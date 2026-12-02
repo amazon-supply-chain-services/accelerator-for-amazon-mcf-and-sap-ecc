@@ -1,0 +1,3 @@
+#Mon Nov 23 18:00:00 UTC 2026
+dataStoreName=INBOUND_SHIPMENTS
+pd_GetInboundShipment=/inboundshipment/get

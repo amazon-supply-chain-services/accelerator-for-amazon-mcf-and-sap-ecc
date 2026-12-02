@@ -1,0 +1,5 @@
+#Mon Nov 23 18:00:00 UTC 2026
+PollScheduler=
+dataStoreName=INBOUND_PLANS
+pd_GetAndConfirmInboundPlan=/inbound/getandconfirm
+pollIntervalMinutes=1

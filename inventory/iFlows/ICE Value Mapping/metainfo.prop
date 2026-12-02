@@ -1,0 +1,5 @@
+#Store metainfo properties
+#Mon Oct 26 21:33:27 UTC 2026
+description=ICE to SAP movement decision table (AmazonICE to SAP), seeded from the merchant template; maintained in the Integration Suite UI.
+source=
+target=

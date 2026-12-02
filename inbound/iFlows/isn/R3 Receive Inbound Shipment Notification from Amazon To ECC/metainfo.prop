@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Thu Oct 29 21:00:00 UTC 2026
+description=ISN business flow\: dedup on NotificationId and updatedTime, read the delivery, post the goods receipt (BAPI_GOODSMVT_CREATE), park SAP rejections in the ISN dead-letter queue

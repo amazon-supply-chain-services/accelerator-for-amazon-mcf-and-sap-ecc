@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Wed Oct 28 05:40:55 UTC 2026
+description=Test-only HTTPS entry. Exception Subprocess logs via logException. SHELL\: wire HTTPS sender + ProcessDirect call in UI.

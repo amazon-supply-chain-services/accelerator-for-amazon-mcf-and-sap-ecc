@@ -1,0 +1,2755 @@
+<?xml version="1.0" encoding="UTF-8"?><bpmn2:definitions xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:ifl="http:///com.sap.ifl.model/Ifl.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_1">
+    <bpmn2:collaboration id="Collaboration_1" name="Default Collaboration">
+        <bpmn2:extensionElements>
+            <ifl:property>
+                <key>namespaceMapping</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>httpSessionHandling</key>
+                <value>None</value>
+            </ifl:property>
+            <ifl:property>
+                <key>accessControlMaxAge</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>returnExceptionToSender</key>
+                <value>false</value>
+            </ifl:property>
+            <ifl:property>
+                <key>log</key>
+                <value>All events</value>
+            </ifl:property>
+            <ifl:property>
+                <key>corsEnabled</key>
+                <value>false</value>
+            </ifl:property>
+            <ifl:property>
+                <key>exposedHeaders</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>componentVersion</key>
+                <value>1.2</value>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedHeaderList</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>ServerTrace</key>
+                <value>false</value>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedOrigins</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>accessControlAllowCredentials</key>
+                <value>false</value>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedHeaders</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedMethods</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>cmdVariantUri</key>
+                <value>ctype::IFlowVariant/cname::IFlowConfiguration/version::1.2.4</value>
+            </ifl:property>
+        </bpmn2:extensionElements>
+        <bpmn2:participant id="Participant_1" ifl:type="EndpointSender" name="Sender">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>enableBasicAuthentication</key>
+                    <value>false</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointSender</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_GetList" ifl:type="EndpointRecevier" name="SAP_GetList">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_GR" ifl:type="EndpointRecevier" name="SAP_GoodsMovement">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_DLQ" ifl:type="EndpointRecevier" name="DeadLetterQueue">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Mail" ifl:type="EndpointRecevier" name="Mail">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Process_1" ifl:type="IntegrationProcess" name="Integration Process" processRef="Process_1">
+            <bpmn2:extensionElements/>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Process_Park" ifl:type="IntegrationProcess" name="Park In DLQ" processRef="Process_Park">
+            <bpmn2:extensionElements/>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Notify" ifl:type="IntegrationProcess" name="Notify Alert" processRef="Process_Notify">
+            <bpmn2:extensionElements/>
+        </bpmn2:participant>
+        <bpmn2:messageFlow id="MessageFlow_4" name="ProcessDirect" sourceRef="Participant_1" targetRef="StartEvent_2">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>ProcessDirect</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>address</key>
+                    <value>{{ISN ProcessDirect Address}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Vendor</key>
+                    <value>SAP</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>ProcessDirect</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>Sender</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>Not Applicable</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::ProcessDirect/vendor::SAP/tp::Not Applicable/mp::Not Applicable/direction::Sender/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Not Applicable</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Sender</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_GetList" name="RFC" sourceRef="RR_GetList" targetRef="Participant_GetList">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{ISN RFC Destination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_GetList</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_GR" name="RFC" sourceRef="RR_GR" targetRef="Participant_GR">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{ISN RFC Destination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_GoodsMovement</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_DLQ" name="JMS" sourceRef="ST_SendDLQ" targetRef="Participant_DLQ">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>JMS</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>UseMessageCompression</key>
+                    <value>{{ISN DLQ Compress}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>JMS</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.6.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>QueueName_outbound</key>
+                    <value>{{ISN DLQ Name}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>DeadLetterQueue</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>EncryptMessage</key>
+                    <value>{{ISN DLQ Encrypt}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>RetentionThresholdAlerting</key>
+                    <value>{{ISN DLQ Retention Alert Days}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ExpirationPeriod</key>
+                    <value>{{ISN DLQ Expiration Days}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>Not Applicable</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransferExchangeProperties</key>
+                    <value>{{ISN DLQ Transfer Exchange Properties}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Not Applicable</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.6.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.6.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>AccessType</key>
+                    <value>{{ISN DLQ Access Type}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+    <bpmn2:messageFlow id="MessageFlow_Mail" name="Mail" sourceRef="NA_Mail" targetRef="Participant_Mail">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>server</key>
+                    <value>{{ISN SMTP Address}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>bcc</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>attachments</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>auth</key>
+                    <value>loginPlain</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subject</key>
+                    <value>${header.CamelEmailSubject}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>encrypt.smime.aes.keysize</key>
+                    <value>128</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>com.sap.it.ide.mail.ui.namespace2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>keep_attachments</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>body</key>
+                    <value>${in.body}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ssl</key>
+                    <value>starttls_optional</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>timeout</key>
+                    <value>30000</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>Mail</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>com.sap.it.ide.mail.ui.archive2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>proxyPort</key>
+                    <value>8080</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>encrypt.smime.des.keysize</key>
+                    <value>128</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>content_type</key>
+                    <value>text/plain</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>locationId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>encrypt.smime.algorithm</key>
+                    <value>aes</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>signature.smime.table</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>from</key>
+                    <value>${header.CamelMailFrom}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>None</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>com.sap.it.ide.mail.ui.archive2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cc</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>attachmentTransferEncoding</key>
+                    <value>auto</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>encrypt.smime.aes.gcm.keysize</key>
+                    <value>128</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>Mail</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>proxyProtocol</key>
+                    <value>socks5</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>content_encoding</key>
+                    <value>UTF-8</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>proxyType</key>
+                    <value>none</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>proxyAlias</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.13</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>proxyHost</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>Mail</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>signature.smime.clearText</key>
+                    <value>1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>encrypt.type</key>
+                    <value>none</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>SMTP</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>tokenCredential</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>to</key>
+                    <value>${header.CamelMailTo}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>encrypt.smime.keys</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:Mail/tp::SMTP/mp::None/direction::Receiver/version::1.13.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>user</key>
+                    <value>{{ISN Alert Credential Name}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+    </bpmn2:collaboration>
+    <bpmn2:process id="Process_1" name="Integration Process">
+        <bpmn2:extensionElements>
+            <ifl:property>
+                <key>transactionTimeout</key>
+                <value>30</value>
+            </ifl:property>
+            <ifl:property>
+                <key>componentVersion</key>
+                <value>1.2</value>
+            </ifl:property>
+            <ifl:property>
+                <key>cmdVariantUri</key>
+                <value>ctype::FlowElementVariant/cname::IntegrationProcess/version::1.2.1</value>
+            </ifl:property>
+            <ifl:property>
+                <key>transactionalHandling</key>
+                <value>Not Required</value>
+            </ifl:property>
+        </bpmn2:extensionElements>
+        <bpmn2:subProcess id="SubProcess_Exc" name="Exception Subprocess">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ErrorEventSubProcessTemplate</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ErrorEventSubProcessTemplate/version::1.1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:callActivity id="ErrLog" name="Log Exception">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>scriptFunction</key>
+                        <value>processData</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>scriptBundleId</key>
+                        <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.1</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>activityType</key>
+                        <value>Script</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>subActivityType</key>
+                        <value>GroovyScript</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>script</key>
+                        <value>logException.groovy</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+                <bpmn2:incoming>ESeq_1</bpmn2:incoming>
+                <bpmn2:outgoing>ESeq_2</bpmn2:outgoing>
+            </bpmn2:callActivity>
+            <bpmn2:endEvent id="ErrEnd_1" name="Error End">
+                <bpmn2:incoming>ESeq_2</bpmn2:incoming>
+                <bpmn2:errorEventDefinition>
+                    <bpmn2:extensionElements>
+                        <ifl:property>
+                            <key>cmdVariantUri</key>
+                            <value>ctype::FlowstepVariant/cname::ErrorEndEvent</value>
+                        </ifl:property>
+                        <ifl:property>
+                            <key>activityType</key>
+                            <value>EndErrorEvent</value>
+                        </ifl:property>
+                    </bpmn2:extensionElements>
+                </bpmn2:errorEventDefinition>
+            </bpmn2:endEvent>
+            <bpmn2:startEvent id="ErrStart_1" name="Error Start">
+                <bpmn2:outgoing>ESeq_1</bpmn2:outgoing>
+                <bpmn2:errorEventDefinition>
+                    <bpmn2:extensionElements>
+                        <ifl:property>
+                            <key>cmdVariantUri</key>
+                            <value>ctype::FlowstepVariant/cname::ErrorStartEvent</value>
+                        </ifl:property>
+                        <ifl:property>
+                            <key>activityType</key>
+                            <value>StartErrorEvent</value>
+                        </ifl:property>
+                    </bpmn2:extensionElements>
+                </bpmn2:errorEventDefinition>
+            </bpmn2:startEvent>
+            <bpmn2:sequenceFlow id="ESeq_2" sourceRef="ErrLog" targetRef="ErrEnd_1"/>
+            <bpmn2:sequenceFlow id="ESeq_1" sourceRef="ErrStart_1" targetRef="ErrLog"/>
+        </bpmn2:subProcess>
+        <bpmn2:startEvent id="StartEvent_2" name="Start">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::MessageStartEvent/version::1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:outgoing>SF_Start_Config</bpmn2:outgoing>
+            <bpmn2:messageEventDefinition/>
+        </bpmn2:startEvent>
+        <bpmn2:callActivity id="CM_Config" name="Set ISN Config">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN GM Code}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN GM Code&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Movement Type}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Movement Type&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Reversal Movement Type}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Reversal Movement Type&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Movement Indicator}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Movement Indicator&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Default Storage Location}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Default Storage Location&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Posting Date Mode}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Posting Date Mode&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Enable Logging}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;enableLogging&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Alerts Enabled}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Alerts Enabled&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Alert Mail To}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Alert Mail To&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Alert Mail From}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Alert Mail From&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN Alert Subject Prefix}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN Alert Subject Prefix&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{ISN DLQ Name}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN DLQ Name&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.5</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_Start_Config</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Config_TitleIn</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="CM_TitleIn" name="Set Title Incoming">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;ISNIncoming&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;title&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.6</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_Config_TitleIn</bpmn2:incoming>
+            <bpmn2:outgoing>SF_TitleIn_LogIn</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_LogIn" name="Log ISNIncoming">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>logMessage.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_TitleIn_LogIn</bpmn2:incoming>
+            <bpmn2:outgoing>SF_LogIn_Dedup</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_Dedup" name="Compute Dedup Key">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>computeDedupKey</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>computeDedupKey.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_LogIn_Dedup</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Dedup_Get</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="DS_Get" name="Dedup Select">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>visibility</key>
+                    <value>global</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>dataStoreId</key>
+                    <value>${property.ISN_DedupKey}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.7</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>DBstorage</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::get/version::1.7.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>operation</key>
+                    <value>get</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>delete</key>
+                    <value>false</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>stopOnMissingEntry</key>
+                    <value>false</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>storageName</key>
+                    <value>{{ISN Dedup Store Name}}</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_Dedup_Get</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Get_Check</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_CheckDup" name="Check Duplicate">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>checkDuplicate</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>checkDuplicate.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_Get_Check</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Check_GwDup</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GwDup_Parse" id="GW_Dup" name="Already Processed?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_Check_GwDup</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GwDup_End</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GwDup_Parse</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="SC_Parse" name="Parse Notification">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>parseNotification</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>parseNotification.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwDup_Parse</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Parse_GwRel</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GwRel_BGet" id="GW_Rel" name="Relevant?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_Parse_GwRel</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GwRel_End</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GwRel_BGet</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="SC_BGetList" name="Build GetList Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildDeliveryRequest</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>buildDeliveryRequest.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwRel_BGet</bpmn2:incoming>
+            <bpmn2:outgoing>SF_BGet_TitleDReq</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="CM_TitleDReq" name="Set Title Delivery Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;DeliveryRequest&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;title&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.6</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_BGet_TitleDReq</bpmn2:incoming>
+            <bpmn2:outgoing>SF_TitleDReq_LogDReq</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_LogDReq" name="Log DeliveryRequest">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>logMessage.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_TitleDReq_LogDReq</bpmn2:incoming>
+            <bpmn2:outgoing>SF_LogDReq_RR</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_GetList" name="Get Delivery">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_LogDReq_RR</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_TitleDResp</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="CM_TitleDResp" name="Set Title Delivery Response">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;DeliveryResponse&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;title&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.6</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_TitleDResp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_TitleDResp_LogDResp</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_LogDResp" name="Log DeliveryResponse">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>logMessage.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_TitleDResp_LogDResp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_LogDResp_PDel</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_PDelivery" name="Parse Delivery">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>parseDelivery</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>parseDelivery.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_LogDResp_PDel</bpmn2:incoming>
+            <bpmn2:outgoing>SF_PDel_GwFound</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GwFound_BGR" id="GW_Found" name="Delivery Found?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_PDel_GwFound</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GwFound_Park1</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GwFound_BGR</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="PC_Park1" name="Park In DLQ (delivery)">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>processId</key>
+                        <value>Process_Park</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.0</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>activityType</key>
+                        <value>ProcessCallElement</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::NonLoopingProcess/version::1.0.4</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>subActivityType</key>
+                        <value>NonLoopingProcess</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwFound_Park1</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Park1_End</bpmn2:outgoing>
+            </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_BuildGR" name="Build GR BAPI">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildGoodsReceipt</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>buildGoodsReceipt.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwFound_BGR</bpmn2:incoming>
+            <bpmn2:outgoing>SF_BGR_GwPost</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GwPost_End" id="GW_Post" name="Anything To Post?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_BGR_GwPost</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GwPost_Park2</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GwPost_Title</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GwPost_End</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="PC_Park2" name="Park In DLQ (matching)">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>processId</key>
+                        <value>Process_Park</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.0</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>activityType</key>
+                        <value>ProcessCallElement</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::NonLoopingProcess/version::1.0.4</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>subActivityType</key>
+                        <value>NonLoopingProcess</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwPost_Park2</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Park2_End</bpmn2:outgoing>
+            </bpmn2:callActivity>
+        <bpmn2:callActivity id="CM_TitleReq" name="Set Title Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;GoodsReceiptRequest&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;title&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.6</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwPost_Title</bpmn2:incoming>
+            <bpmn2:outgoing>SF_TitleReq_LogReq</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_LogReq" name="Log GoodsReceiptRequest">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>logMessage.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_TitleReq_LogReq</bpmn2:incoming>
+            <bpmn2:outgoing>SF_LogReq_RR</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_GR" name="Post BAPI_GOODSMVT_CREATE">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_LogReq_RR</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_TitleResp</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="CM_TitleResp" name="Set Title Response">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;GoodsReceiptResponse&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;title&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.6</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_TitleResp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_TitleResp_LogResp</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_LogResp" name="Log GoodsReceiptResponse">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>logMessage.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_TitleResp_LogResp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_LogResp_Check</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_CheckRet" name="Check BAPI Return">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>checkBapiReturn</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>checkBapiReturn.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_LogResp_Check</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Check_GwPosted</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GwPosted_Park3" id="GW_Posted" name="Posted?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_Check_GwPosted</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GwPosted_Put</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GwPosted_Park3</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="PC_Park3" name="Park In DLQ (goods receipt)">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>processId</key>
+                        <value>Process_Park</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.0</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>activityType</key>
+                        <value>ProcessCallElement</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::NonLoopingProcess/version::1.0.4</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>subActivityType</key>
+                        <value>NonLoopingProcess</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwPosted_Park3</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Park3_End</bpmn2:outgoing>
+            </bpmn2:callActivity>
+        <bpmn2:callActivity id="DS_Put" name="Write Dedup Key">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>visibility</key>
+                    <value>global</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>alert</key>
+                    <value>2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>encrypt</key>
+                    <value>true</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>expire</key>
+                    <value>{{ISN Dedup Retention Days}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>messageId</key>
+                    <value>${property.ISN_DedupKey}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.7</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>override</key>
+                    <value>false</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>DBstorage</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::put/version::1.7.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>operation</key>
+                    <value>put</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>storageName</key>
+                    <value>{{ISN Dedup Store Name}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>includeMessageHeaders</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwPosted_Put</bpmn2:incoming>
+            <bpmn2:outgoing>SF_Put_End</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:endEvent id="EndEvent_2" name="End">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::MessageEndEvent/version::1.1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GwDup_End</bpmn2:incoming>
+            <bpmn2:incoming>SF_GwRel_End</bpmn2:incoming>
+            <bpmn2:incoming>SF_Park1_End</bpmn2:incoming>
+            <bpmn2:incoming>SF_Park2_End</bpmn2:incoming>
+            <bpmn2:incoming>SF_GwPost_End</bpmn2:incoming>
+            <bpmn2:incoming>SF_Park3_End</bpmn2:incoming>
+            <bpmn2:incoming>SF_Put_End</bpmn2:incoming>
+            <bpmn2:messageEventDefinition/>
+        </bpmn2:endEvent>
+        <bpmn2:sequenceFlow id="SF_GwDup_End" name="Duplicate" sourceRef="GW_Dup" targetRef="EndEvent_2">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GwDup_End_1792607464012" xsi:type="bpmn2:tFormalExpression">${property.ISN_IsDuplicate} = 'true'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwDup_Parse" name="New" sourceRef="GW_Dup" targetRef="SC_Parse">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwRel_End" name="Ignored" sourceRef="GW_Rel" targetRef="EndEvent_2">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GwRel_End_1792607464012" xsi:type="bpmn2:tFormalExpression">${property.ISN_Result} = 'IGNORED'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwRel_BGet" name="Relevant" sourceRef="GW_Rel" targetRef="SC_BGetList">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwFound_Park1" name="Rejected" sourceRef="GW_Found" targetRef="PC_Park1">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GwFound_Park1_1792607464012" xsi:type="bpmn2:tFormalExpression">${property.ISN_Result} = 'REJECTED'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwFound_BGR" name="Found" sourceRef="GW_Found" targetRef="SC_BuildGR">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwPost_Park2" name="Rejected" sourceRef="GW_Post" targetRef="PC_Park2">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GwPost_Park2_1792607464012" xsi:type="bpmn2:tFormalExpression">${property.ISN_Result} = 'REJECTED'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwPost_Title" name="Post" sourceRef="GW_Post" targetRef="CM_TitleReq">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GwPost_Title_1792607464012" xsi:type="bpmn2:tFormalExpression">${property.ISN_HasItems} = 'true'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwPost_End" name="Nothing To Post" sourceRef="GW_Post" targetRef="EndEvent_2">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwPosted_Put" name="Posted" sourceRef="GW_Posted" targetRef="DS_Put">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GwPosted_Put_1792607464012" xsi:type="bpmn2:tFormalExpression">${property.ISN_Result} = 'POSTED'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GwPosted_Park3" name="Rejected" sourceRef="GW_Posted" targetRef="PC_Park3">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_Start_Config" sourceRef="StartEvent_2" targetRef="CM_Config"/>
+        <bpmn2:sequenceFlow id="SF_Config_TitleIn" sourceRef="CM_Config" targetRef="CM_TitleIn"/>
+        <bpmn2:sequenceFlow id="SF_TitleIn_LogIn" sourceRef="CM_TitleIn" targetRef="SC_LogIn"/>
+        <bpmn2:sequenceFlow id="SF_LogIn_Dedup" sourceRef="SC_LogIn" targetRef="SC_Dedup"/>
+        <bpmn2:sequenceFlow id="SF_Dedup_Get" sourceRef="SC_Dedup" targetRef="DS_Get"/>
+        <bpmn2:sequenceFlow id="SF_Get_Check" sourceRef="DS_Get" targetRef="SC_CheckDup"/>
+        <bpmn2:sequenceFlow id="SF_Check_GwDup" sourceRef="SC_CheckDup" targetRef="GW_Dup"/>
+        <bpmn2:sequenceFlow id="SF_Parse_GwRel" sourceRef="SC_Parse" targetRef="GW_Rel"/>
+        <bpmn2:sequenceFlow id="SF_BGet_TitleDReq" sourceRef="SC_BGetList" targetRef="CM_TitleDReq"/>
+        <bpmn2:sequenceFlow id="SF_TitleDReq_LogDReq" sourceRef="CM_TitleDReq" targetRef="SC_LogDReq"/>
+        <bpmn2:sequenceFlow id="SF_LogDReq_RR" sourceRef="SC_LogDReq" targetRef="RR_GetList"/>
+        <bpmn2:sequenceFlow id="SF_RR_TitleDResp" sourceRef="RR_GetList" targetRef="CM_TitleDResp"/>
+        <bpmn2:sequenceFlow id="SF_TitleDResp_LogDResp" sourceRef="CM_TitleDResp" targetRef="SC_LogDResp"/>
+        <bpmn2:sequenceFlow id="SF_LogDResp_PDel" sourceRef="SC_LogDResp" targetRef="SC_PDelivery"/>
+        <bpmn2:sequenceFlow id="SF_PDel_GwFound" sourceRef="SC_PDelivery" targetRef="GW_Found"/>
+        <bpmn2:sequenceFlow id="SF_Park1_End" sourceRef="PC_Park1" targetRef="EndEvent_2"/>
+        <bpmn2:sequenceFlow id="SF_BGR_GwPost" sourceRef="SC_BuildGR" targetRef="GW_Post"/>
+        <bpmn2:sequenceFlow id="SF_Park2_End" sourceRef="PC_Park2" targetRef="EndEvent_2"/>
+        <bpmn2:sequenceFlow id="SF_TitleReq_LogReq" sourceRef="CM_TitleReq" targetRef="SC_LogReq"/>
+        <bpmn2:sequenceFlow id="SF_LogReq_RR" sourceRef="SC_LogReq" targetRef="RR_GR"/>
+        <bpmn2:sequenceFlow id="SF_RR_TitleResp" sourceRef="RR_GR" targetRef="CM_TitleResp"/>
+        <bpmn2:sequenceFlow id="SF_TitleResp_LogResp" sourceRef="CM_TitleResp" targetRef="SC_LogResp"/>
+        <bpmn2:sequenceFlow id="SF_LogResp_Check" sourceRef="SC_LogResp" targetRef="SC_CheckRet"/>
+        <bpmn2:sequenceFlow id="SF_Check_GwPosted" sourceRef="SC_CheckRet" targetRef="GW_Posted"/>
+        <bpmn2:sequenceFlow id="SF_Park3_End" sourceRef="PC_Park3" targetRef="EndEvent_2"/>
+        <bpmn2:sequenceFlow id="SF_Put_End" sourceRef="DS_Put" targetRef="EndEvent_2"/>
+    </bpmn2:process>
+    <bpmn2:process id="Process_Park" name="Park In DLQ">
+        <bpmn2:extensionElements>
+            <ifl:property>
+                <key>transactionTimeout</key>
+                <value>30</value>
+            </ifl:property>
+            <ifl:property>
+                <key>processType</key>
+                <value>directCall</value>
+            </ifl:property>
+            <ifl:property>
+                <key>componentVersion</key>
+                <value>1.1</value>
+            </ifl:property>
+            <ifl:property>
+                <key>cmdVariantUri</key>
+                <value>ctype::FlowElementVariant/cname::LocalIntegrationProcess/version::1.1.3</value>
+            </ifl:property>
+            <ifl:property>
+                <key>transactionalHandling</key>
+                <value>From Calling Process</value>
+            </ifl:property>
+        </bpmn2:extensionElements>
+        <bpmn2:startEvent id="LS_Start" name="Start Park">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::StartEvent</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>StartEvent</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:outgoing>SF_L_Start_Prep</bpmn2:outgoing>
+        </bpmn2:startEvent>
+        <bpmn2:callActivity id="CM_PrepDLQ" name="Prepare DLQ Message">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>expression</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;expression&lt;/cell&gt;&lt;cell id='Value'&gt;${property.ISN_ErrorText}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN_ErrorText&lt;/cell&gt;&lt;cell id='Datatype'&gt;java.lang.String&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;expression&lt;/cell&gt;&lt;cell id='Value'&gt;${property.vbeln}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN_Delivery&lt;/cell&gt;&lt;cell id='Datatype'&gt;java.lang.String&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;expression&lt;/cell&gt;&lt;cell id='Value'&gt;${property.ISN_DedupKey}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;ISN_DedupKey&lt;/cell&gt;&lt;cell id='Datatype'&gt;java.lang.String&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value>${property.ISN_OriginalBody}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.1</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_L_Start_Prep</bpmn2:incoming>
+            <bpmn2:outgoing>SF_L_Prep_Title</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="CM_TitleRej" name="Set Title Rejected">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;ISNRejected&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;title&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.6</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_L_Prep_Title</bpmn2:incoming>
+            <bpmn2:outgoing>SF_L_Title_Log</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_LogRej" name="Log ISNRejected">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>logMessage.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_L_Title_Log</bpmn2:incoming>
+            <bpmn2:outgoing>SF_L_Log_Send</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="ST_SendDLQ" name="Send to DLQ">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Send</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Send/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_L_Log_Send</bpmn2:incoming>
+            <bpmn2:outgoing>SF_L_Send_End</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="PC_Notify" name="Notify Alert">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>processId</key>
+                        <value>Process_Notify</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.0</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>activityType</key>
+                        <value>ProcessCallElement</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::NonLoopingProcess/version::1.0.4</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>subActivityType</key>
+                        <value>NonLoopingProcess</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_L_Send_End</bpmn2:incoming>
+            <bpmn2:outgoing>SF_L_Notify_End</bpmn2:outgoing>
+            </bpmn2:callActivity>
+        <bpmn2:endEvent id="LS_End" name="End Park">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::EndEvent</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>EndEvent</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_L_Notify_End</bpmn2:incoming>
+        </bpmn2:endEvent>
+        <bpmn2:sequenceFlow id="SF_L_Start_Prep" sourceRef="LS_Start" targetRef="CM_PrepDLQ"/>
+        <bpmn2:sequenceFlow id="SF_L_Prep_Title" sourceRef="CM_PrepDLQ" targetRef="CM_TitleRej"/>
+        <bpmn2:sequenceFlow id="SF_L_Title_Log" sourceRef="CM_TitleRej" targetRef="SC_LogRej"/>
+        <bpmn2:sequenceFlow id="SF_L_Log_Send" sourceRef="SC_LogRej" targetRef="ST_SendDLQ"/>
+        <bpmn2:sequenceFlow id="SF_L_Send_End" sourceRef="ST_SendDLQ" targetRef="PC_Notify"/>
+        <bpmn2:sequenceFlow id="SF_L_Notify_End" sourceRef="PC_Notify" targetRef="LS_End"/>
+    </bpmn2:process>
+    <bpmn2:process id="Process_Notify" name="Notify Alert">
+        <bpmn2:extensionElements>
+            <ifl:property>
+                <key>transactionTimeout</key>
+                <value>30</value>
+            </ifl:property>
+            <ifl:property>
+                <key>processType</key>
+                <value>directCall</value>
+            </ifl:property>
+            <ifl:property>
+                <key>componentVersion</key>
+                <value>1.1</value>
+            </ifl:property>
+            <ifl:property>
+                <key>cmdVariantUri</key>
+                <value>ctype::FlowElementVariant/cname::LocalIntegrationProcess/version::1.1.3</value>
+            </ifl:property>
+            <ifl:property>
+                <key>transactionalHandling</key>
+                <value>From Calling Process</value>
+            </ifl:property>
+        </bpmn2:extensionElements>
+        <bpmn2:startEvent id="NA_Start" name="Start">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::StartEvent</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>StartEvent</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:outgoing>NA_F0</bpmn2:outgoing>
+        </bpmn2:startEvent>
+        <bpmn2:callActivity id="NA_Build" name="Build Mail">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildAlertMail</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>buildAlertMail.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>NA_F0</bpmn2:incoming>
+            <bpmn2:outgoing>NA_F1</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="NA_FSend" id="NA_GwSend" name="Send?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>NA_F1</bpmn2:incoming>
+            <bpmn2:outgoing>NA_FNoSend</bpmn2:outgoing>
+            <bpmn2:outgoing>NA_FSend</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:serviceTask id="NA_Mail" name="Send Mail">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Send</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Send/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>NA_FSend</bpmn2:incoming>
+            <bpmn2:outgoing>NA_F4</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:endEvent id="NA_End" name="End">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::EndEvent</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>EndEvent</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>NA_FNoSend</bpmn2:incoming>
+            <bpmn2:incoming>NA_F4</bpmn2:incoming>
+        </bpmn2:endEvent>
+        <bpmn2:subProcess id="NA_ErrSub" name="Exception Subprocess Notify">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ErrorEventSubProcessTemplate</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ErrorEventSubProcessTemplate/version::1.1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:startEvent id="NA_ErrStart" name="Error Start">
+                <bpmn2:outgoing>NA_EF1</bpmn2:outgoing>
+                <bpmn2:errorEventDefinition>
+                    <bpmn2:extensionElements>
+                        <ifl:property>
+                            <key>cmdVariantUri</key>
+                            <value>ctype::FlowstepVariant/cname::ErrorStartEvent</value>
+                        </ifl:property>
+                        <ifl:property>
+                            <key>activityType</key>
+                            <value>StartErrorEvent</value>
+                        </ifl:property>
+                    </bpmn2:extensionElements>
+                </bpmn2:errorEventDefinition>
+            </bpmn2:startEvent>
+            <bpmn2:callActivity id="NA_ErrLog" name="Log Exception">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>scriptFunction</key>
+                        <value>processData</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>scriptBundleId</key>
+                        <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.1</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>activityType</key>
+                        <value>Script</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>subActivityType</key>
+                        <value>GroovyScript</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>script</key>
+                        <value>logException.groovy</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+            <bpmn2:incoming>NA_EF1</bpmn2:incoming>
+            <bpmn2:outgoing>NA_EF2</bpmn2:outgoing>
+            </bpmn2:callActivity>
+            <bpmn2:endEvent id="NA_ErrEnd" name="End">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.1</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::MessageEndEvent/version::1.1.0</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+                <bpmn2:incoming>NA_EF2</bpmn2:incoming>
+                <bpmn2:messageEventDefinition/>
+            </bpmn2:endEvent>
+            <bpmn2:sequenceFlow id="NA_EF2" sourceRef="NA_ErrLog" targetRef="NA_ErrEnd"/>
+            <bpmn2:sequenceFlow id="NA_EF1" sourceRef="NA_ErrStart" targetRef="NA_ErrLog"/>
+        </bpmn2:subProcess>
+        <bpmn2:sequenceFlow id="NA_F0" sourceRef="NA_Start" targetRef="NA_Build"/>
+        <bpmn2:sequenceFlow id="NA_F1" sourceRef="NA_Build" targetRef="NA_GwSend"/>
+        <bpmn2:sequenceFlow id="NA_FNoSend" name="No" sourceRef="NA_GwSend" targetRef="NA_End">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_NA_FNoSend" xsi:type="bpmn2:tFormalExpression">${property.alertSend} = 'false'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="NA_FSend" name="Yes" sourceRef="NA_GwSend" targetRef="NA_Mail">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="NA_F4" sourceRef="NA_Mail" targetRef="NA_End"/>
+    </bpmn2:process>
+    <bpmndi:BPMNDiagram id="BPMNDiagram_1" name="Default Collaboration Diagram">
+        <bpmndi:BPMNPlane bpmnElement="Collaboration_1" id="BPMNPlane_1">
+            <bpmndi:BPMNShape bpmnElement="StartEvent_2" id="BPMNShape_StartEvent_2">
+                <dc:Bounds height="32.0" width="32.0" x="290.0" y="174.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_Config" id="BPMNShape_CM_Config">
+                <dc:Bounds height="60.0" width="100.0" x="352.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_TitleIn" id="BPMNShape_CM_TitleIn">
+                <dc:Bounds height="60.0" width="100.0" x="482.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_LogIn" id="BPMNShape_SC_LogIn">
+                <dc:Bounds height="60.0" width="100.0" x="612.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_Dedup" id="BPMNShape_SC_Dedup">
+                <dc:Bounds height="60.0" width="100.0" x="742.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="DS_Get" id="BPMNShape_DS_Get">
+                <dc:Bounds height="60.0" width="100.0" x="872.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_CheckDup" id="BPMNShape_SC_CheckDup">
+                <dc:Bounds height="60.0" width="100.0" x="1002.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Dup" id="BPMNShape_GW_Dup">
+                <dc:Bounds height="40.0" width="40.0" x="1132.0" y="170.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_Parse" id="BPMNShape_SC_Parse">
+                <dc:Bounds height="60.0" width="100.0" x="1202.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Rel" id="BPMNShape_GW_Rel">
+                <dc:Bounds height="40.0" width="40.0" x="1332.0" y="170.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BGetList" id="BPMNShape_SC_BGetList">
+                <dc:Bounds height="60.0" width="100.0" x="1402.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_TitleDReq" id="BPMNShape_CM_TitleDReq">
+                <dc:Bounds height="60.0" width="100.0" x="1532.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_LogDReq" id="BPMNShape_SC_LogDReq">
+                <dc:Bounds height="60.0" width="100.0" x="1662.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_GetList" id="BPMNShape_RR_GetList">
+                <dc:Bounds height="60.0" width="100.0" x="1792.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_TitleDResp" id="BPMNShape_CM_TitleDResp">
+                <dc:Bounds height="60.0" width="100.0" x="1922.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_LogDResp" id="BPMNShape_SC_LogDResp">
+                <dc:Bounds height="60.0" width="100.0" x="2052.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PDelivery" id="BPMNShape_SC_PDelivery">
+                <dc:Bounds height="60.0" width="100.0" x="2182.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Found" id="BPMNShape_GW_Found">
+                <dc:Bounds height="40.0" width="40.0" x="2312.0" y="170.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BuildGR" id="BPMNShape_SC_BuildGR">
+                <dc:Bounds height="60.0" width="100.0" x="2382.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Post" id="BPMNShape_GW_Post">
+                <dc:Bounds height="40.0" width="40.0" x="2512.0" y="170.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_TitleReq" id="BPMNShape_CM_TitleReq">
+                <dc:Bounds height="60.0" width="100.0" x="2582.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_LogReq" id="BPMNShape_SC_LogReq">
+                <dc:Bounds height="60.0" width="100.0" x="2712.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_GR" id="BPMNShape_RR_GR">
+                <dc:Bounds height="60.0" width="100.0" x="2842.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_TitleResp" id="BPMNShape_CM_TitleResp">
+                <dc:Bounds height="60.0" width="100.0" x="2972.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_LogResp" id="BPMNShape_SC_LogResp">
+                <dc:Bounds height="60.0" width="100.0" x="3102.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_CheckRet" id="BPMNShape_SC_CheckRet">
+                <dc:Bounds height="60.0" width="100.0" x="3232.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Posted" id="BPMNShape_GW_Posted">
+                <dc:Bounds height="40.0" width="40.0" x="3362.0" y="170.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="DS_Put" id="BPMNShape_DS_Put">
+                <dc:Bounds height="60.0" width="100.0" x="3432.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="EndEvent_2" id="BPMNShape_EndEvent_2">
+                <dc:Bounds height="32.0" width="32.0" x="3562.0" y="174.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="PC_Park1" id="BPMNShape_PC_Park1">
+                <dc:Bounds height="60.0" width="100.0" x="2282.0" y="300.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="PC_Park2" id="BPMNShape_PC_Park2">
+                <dc:Bounds height="60.0" width="100.0" x="2482.0" y="300.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="PC_Park3" id="BPMNShape_PC_Park3">
+                <dc:Bounds height="60.0" width="100.0" x="3332.0" y="300.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SubProcess_Exc" id="BPMNShape_SubProcess_Exc">
+                <dc:Bounds height="140.0" width="430.0" x="300.0" y="420.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="ErrStart_1" id="BPMNShape_ErrStart_1">
+                <dc:Bounds height="32.0" width="32.0" x="330.0" y="474.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="ErrLog" id="BPMNShape_ErrLog">
+                <dc:Bounds height="60.0" width="100.0" x="440.0" y="460.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="ErrEnd_1" id="BPMNShape_ErrEnd_1">
+                <dc:Bounds height="32.0" width="32.0" x="640.0" y="474.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="LS_Start" id="BPMNShape_LS_Start">
+                <dc:Bounds height="32.0" width="32.0" x="290.0" y="744.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_PrepDLQ" id="BPMNShape_CM_PrepDLQ">
+                <dc:Bounds height="60.0" width="100.0" x="372.0" y="730.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_TitleRej" id="BPMNShape_CM_TitleRej">
+                <dc:Bounds height="60.0" width="100.0" x="522.0" y="730.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_LogRej" id="BPMNShape_SC_LogRej">
+                <dc:Bounds height="60.0" width="100.0" x="672.0" y="730.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="ST_SendDLQ" id="BPMNShape_ST_SendDLQ">
+                <dc:Bounds height="60.0" width="100.0" x="822.0" y="730.0"/>
+            </bpmndi:BPMNShape>
+            
+            <bpmndi:BPMNShape bpmnElement="Participant_Process_1" id="BPMNShape_Participant_Process_1">
+                <dc:Bounds height="540.0" width="3384.0" x="250.0" y="60.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Process_Park" id="BPMNShape_Participant_Process_Park">
+                <dc:Bounds height="200.0" width="1000.0" x="250.0" y="660.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_1" id="BPMNShape_Participant_1">
+                <dc:Bounds height="140.0" width="100.0" x="40.0" y="120.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_GetList" id="BPMNShape_Participant_GetList">
+                <dc:Bounds height="140.0" width="100.0" x="1792.0" y="920.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_GR" id="BPMNShape_Participant_GR">
+                <dc:Bounds height="140.0" width="100.0" x="2842.0" y="920.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_DLQ" id="BPMNShape_Participant_DLQ">
+                <dc:Bounds height="140.0" width="100.0" x="822.0" y="920.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwDup_End" id="BPMNEdge_SF_GwDup_End" sourceElement="BPMNShape_GW_Dup" targetElement="BPMNShape_EndEvent_2">
+                <di:waypoint x="1152.0" xsi:type="dc:Point" y="170.0"/>
+                <di:waypoint x="1152.0" xsi:type="dc:Point" y="95.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="95.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="174.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwDup_Parse" id="BPMNEdge_SF_GwDup_Parse" sourceElement="BPMNShape_GW_Dup" targetElement="BPMNShape_SC_Parse">
+                <di:waypoint x="1172.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1202.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwRel_End" id="BPMNEdge_SF_GwRel_End" sourceElement="BPMNShape_GW_Rel" targetElement="BPMNShape_EndEvent_2">
+                <di:waypoint x="1352.0" xsi:type="dc:Point" y="170.0"/>
+                <di:waypoint x="1352.0" xsi:type="dc:Point" y="95.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="95.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="174.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwRel_BGet" id="BPMNEdge_SF_GwRel_BGet" sourceElement="BPMNShape_GW_Rel" targetElement="BPMNShape_SC_BGetList">
+                <di:waypoint x="1372.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1402.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwFound_Park1" id="BPMNEdge_SF_GwFound_Park1" sourceElement="BPMNShape_GW_Found" targetElement="BPMNShape_PC_Park1">
+                <di:waypoint x="2332.0" xsi:type="dc:Point" y="210.0"/>
+                <di:waypoint x="2332.0" xsi:type="dc:Point" y="300.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwFound_BGR" id="BPMNEdge_SF_GwFound_BGR" sourceElement="BPMNShape_GW_Found" targetElement="BPMNShape_SC_BuildGR">
+                <di:waypoint x="2352.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2382.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwPost_Park2" id="BPMNEdge_SF_GwPost_Park2" sourceElement="BPMNShape_GW_Post" targetElement="BPMNShape_PC_Park2">
+                <di:waypoint x="2532.0" xsi:type="dc:Point" y="210.0"/>
+                <di:waypoint x="2532.0" xsi:type="dc:Point" y="300.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwPost_Title" id="BPMNEdge_SF_GwPost_Title" sourceElement="BPMNShape_GW_Post" targetElement="BPMNShape_CM_TitleReq">
+                <di:waypoint x="2552.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2582.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwPost_End" id="BPMNEdge_SF_GwPost_End" sourceElement="BPMNShape_GW_Post" targetElement="BPMNShape_EndEvent_2">
+                <di:waypoint x="2532.0" xsi:type="dc:Point" y="170.0"/>
+                <di:waypoint x="2532.0" xsi:type="dc:Point" y="95.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="95.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="174.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwPosted_Put" id="BPMNEdge_SF_GwPosted_Put" sourceElement="BPMNShape_GW_Posted" targetElement="BPMNShape_DS_Put">
+                <di:waypoint x="3402.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="3432.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GwPosted_Park3" id="BPMNEdge_SF_GwPosted_Park3" sourceElement="BPMNShape_GW_Posted" targetElement="BPMNShape_PC_Park3">
+                <di:waypoint x="3382.0" xsi:type="dc:Point" y="210.0"/>
+                <di:waypoint x="3382.0" xsi:type="dc:Point" y="300.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Start_Config" id="BPMNEdge_SF_Start_Config" sourceElement="BPMNShape_StartEvent_2" targetElement="BPMNShape_CM_Config">
+                <di:waypoint x="322.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="352.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Config_TitleIn" id="BPMNEdge_SF_Config_TitleIn" sourceElement="BPMNShape_CM_Config" targetElement="BPMNShape_CM_TitleIn">
+                <di:waypoint x="452.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="482.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_TitleIn_LogIn" id="BPMNEdge_SF_TitleIn_LogIn" sourceElement="BPMNShape_CM_TitleIn" targetElement="BPMNShape_SC_LogIn">
+                <di:waypoint x="582.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="612.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_LogIn_Dedup" id="BPMNEdge_SF_LogIn_Dedup" sourceElement="BPMNShape_SC_LogIn" targetElement="BPMNShape_SC_Dedup">
+                <di:waypoint x="712.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="742.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Dedup_Get" id="BPMNEdge_SF_Dedup_Get" sourceElement="BPMNShape_SC_Dedup" targetElement="BPMNShape_DS_Get">
+                <di:waypoint x="842.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="872.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Get_Check" id="BPMNEdge_SF_Get_Check" sourceElement="BPMNShape_DS_Get" targetElement="BPMNShape_SC_CheckDup">
+                <di:waypoint x="972.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1002.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Check_GwDup" id="BPMNEdge_SF_Check_GwDup" sourceElement="BPMNShape_SC_CheckDup" targetElement="BPMNShape_GW_Dup">
+                <di:waypoint x="1102.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1132.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Parse_GwRel" id="BPMNEdge_SF_Parse_GwRel" sourceElement="BPMNShape_SC_Parse" targetElement="BPMNShape_GW_Rel">
+                <di:waypoint x="1302.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1332.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_BGet_TitleDReq" id="BPMNEdge_SF_BGet_TitleDReq" sourceElement="BPMNShape_SC_BGetList" targetElement="BPMNShape_CM_TitleDReq">
+                <di:waypoint x="1502.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1532.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_TitleDReq_LogDReq" id="BPMNEdge_SF_TitleDReq_LogDReq" sourceElement="BPMNShape_CM_TitleDReq" targetElement="BPMNShape_SC_LogDReq">
+                <di:waypoint x="1632.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1662.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_LogDReq_RR" id="BPMNEdge_SF_LogDReq_RR" sourceElement="BPMNShape_SC_LogDReq" targetElement="BPMNShape_RR_GetList">
+                <di:waypoint x="1762.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1792.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_TitleDResp" id="BPMNEdge_SF_RR_TitleDResp" sourceElement="BPMNShape_RR_GetList" targetElement="BPMNShape_CM_TitleDResp">
+                <di:waypoint x="1892.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="1922.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_TitleDResp_LogDResp" id="BPMNEdge_SF_TitleDResp_LogDResp" sourceElement="BPMNShape_CM_TitleDResp" targetElement="BPMNShape_SC_LogDResp">
+                <di:waypoint x="2022.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2052.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_LogDResp_PDel" id="BPMNEdge_SF_LogDResp_PDel" sourceElement="BPMNShape_SC_LogDResp" targetElement="BPMNShape_SC_PDelivery">
+                <di:waypoint x="2152.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2182.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_PDel_GwFound" id="BPMNEdge_SF_PDel_GwFound" sourceElement="BPMNShape_SC_PDelivery" targetElement="BPMNShape_GW_Found">
+                <di:waypoint x="2282.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2312.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Park1_End" id="BPMNEdge_SF_Park1_End" sourceElement="BPMNShape_PC_Park1" targetElement="BPMNShape_EndEvent_2">
+                <di:waypoint x="2382.0" xsi:type="dc:Point" y="330.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="330.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="206.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_BGR_GwPost" id="BPMNEdge_SF_BGR_GwPost" sourceElement="BPMNShape_SC_BuildGR" targetElement="BPMNShape_GW_Post">
+                <di:waypoint x="2482.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2512.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Park2_End" id="BPMNEdge_SF_Park2_End" sourceElement="BPMNShape_PC_Park2" targetElement="BPMNShape_EndEvent_2">
+                <di:waypoint x="2582.0" xsi:type="dc:Point" y="330.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="330.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="206.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_TitleReq_LogReq" id="BPMNEdge_SF_TitleReq_LogReq" sourceElement="BPMNShape_CM_TitleReq" targetElement="BPMNShape_SC_LogReq">
+                <di:waypoint x="2682.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2712.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_LogReq_RR" id="BPMNEdge_SF_LogReq_RR" sourceElement="BPMNShape_SC_LogReq" targetElement="BPMNShape_RR_GR">
+                <di:waypoint x="2812.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2842.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_TitleResp" id="BPMNEdge_SF_RR_TitleResp" sourceElement="BPMNShape_RR_GR" targetElement="BPMNShape_CM_TitleResp">
+                <di:waypoint x="2942.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="2972.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_TitleResp_LogResp" id="BPMNEdge_SF_TitleResp_LogResp" sourceElement="BPMNShape_CM_TitleResp" targetElement="BPMNShape_SC_LogResp">
+                <di:waypoint x="3072.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="3102.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_LogResp_Check" id="BPMNEdge_SF_LogResp_Check" sourceElement="BPMNShape_SC_LogResp" targetElement="BPMNShape_SC_CheckRet">
+                <di:waypoint x="3202.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="3232.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Check_GwPosted" id="BPMNEdge_SF_Check_GwPosted" sourceElement="BPMNShape_SC_CheckRet" targetElement="BPMNShape_GW_Posted">
+                <di:waypoint x="3332.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="3362.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Park3_End" id="BPMNEdge_SF_Park3_End" sourceElement="BPMNShape_PC_Park3" targetElement="BPMNShape_EndEvent_2">
+                <di:waypoint x="3432.0" xsi:type="dc:Point" y="330.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="330.0"/>
+                <di:waypoint x="3578.0" xsi:type="dc:Point" y="206.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_Put_End" id="BPMNEdge_SF_Put_End" sourceElement="BPMNShape_DS_Put" targetElement="BPMNShape_EndEvent_2">
+                <di:waypoint x="3532.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="3562.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_L_Start_Prep" id="BPMNEdge_SF_L_Start_Prep" sourceElement="BPMNShape_LS_Start" targetElement="BPMNShape_CM_PrepDLQ">
+                <di:waypoint x="322.0" xsi:type="dc:Point" y="760.0"/>
+                <di:waypoint x="372.0" xsi:type="dc:Point" y="760.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_L_Prep_Title" id="BPMNEdge_SF_L_Prep_Title" sourceElement="BPMNShape_CM_PrepDLQ" targetElement="BPMNShape_CM_TitleRej">
+                <di:waypoint x="472.0" xsi:type="dc:Point" y="760.0"/>
+                <di:waypoint x="522.0" xsi:type="dc:Point" y="760.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_L_Title_Log" id="BPMNEdge_SF_L_Title_Log" sourceElement="BPMNShape_CM_TitleRej" targetElement="BPMNShape_SC_LogRej">
+                <di:waypoint x="622.0" xsi:type="dc:Point" y="760.0"/>
+                <di:waypoint x="672.0" xsi:type="dc:Point" y="760.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_L_Log_Send" id="BPMNEdge_SF_L_Log_Send" sourceElement="BPMNShape_SC_LogRej" targetElement="BPMNShape_ST_SendDLQ">
+                <di:waypoint x="772.0" xsi:type="dc:Point" y="760.0"/>
+                <di:waypoint x="822.0" xsi:type="dc:Point" y="760.0"/>
+            </bpmndi:BPMNEdge>
+            
+            <bpmndi:BPMNEdge bpmnElement="ESeq_1" id="BPMNEdge_ESeq_1" sourceElement="BPMNShape_ErrStart_1" targetElement="BPMNShape_ErrLog">
+                <di:waypoint x="362.0" xsi:type="dc:Point" y="490.0"/>
+                <di:waypoint x="440.0" xsi:type="dc:Point" y="490.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="ESeq_2" id="BPMNEdge_ESeq_2" sourceElement="BPMNShape_ErrLog" targetElement="BPMNShape_ErrEnd_1">
+                <di:waypoint x="540.0" xsi:type="dc:Point" y="490.0"/>
+                <di:waypoint x="640.0" xsi:type="dc:Point" y="490.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_4" id="BPMNEdge_MessageFlow_4" sourceElement="BPMNShape_Participant_1" targetElement="BPMNShape_StartEvent_2">
+                <di:waypoint x="140.0" xsi:type="dc:Point" y="190.0"/>
+                <di:waypoint x="290.0" xsi:type="dc:Point" y="190.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_GetList" id="BPMNEdge_MessageFlow_GetList" sourceElement="BPMNShape_RR_GetList" targetElement="BPMNShape_Participant_GetList">
+                <di:waypoint x="1842.0" xsi:type="dc:Point" y="220.0"/>
+                <di:waypoint x="1842.0" xsi:type="dc:Point" y="920.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_GR" id="BPMNEdge_MessageFlow_GR" sourceElement="BPMNShape_RR_GR" targetElement="BPMNShape_Participant_GR">
+                <di:waypoint x="2892.0" xsi:type="dc:Point" y="220.0"/>
+                <di:waypoint x="2892.0" xsi:type="dc:Point" y="920.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_DLQ" id="BPMNEdge_MessageFlow_DLQ" sourceElement="BPMNShape_ST_SendDLQ" targetElement="BPMNShape_Participant_DLQ">
+                <di:waypoint x="872.0" xsi:type="dc:Point" y="790.0"/>
+                <di:waypoint x="872.0" xsi:type="dc:Point" y="920.0"/>
+            </bpmndi:BPMNEdge>
+        <bpmndi:BPMNShape bpmnElement="PC_Notify" id="BPMNShape_PC_Notify">
+                <dc:Bounds height="60.0" width="100.0" x="972.0" y="730.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="LS_End" id="BPMNShape_LS_End">
+                <dc:Bounds height="32.0" width="32.0" x="1122.0" y="744.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_Start" id="BPMNShape_NA_Start">
+                <dc:Bounds height="32.0" width="32.0" x="277.0" y="1184.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_Build" id="BPMNShape_NA_Build">
+                <dc:Bounds height="60.0" width="100.0" x="337.0" y="1170.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_GwSend" id="BPMNShape_NA_GwSend">
+                <dc:Bounds height="40.0" width="40.0" x="477.0" y="1180.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_Mail" id="BPMNShape_NA_Mail">
+                <dc:Bounds height="60.0" width="100.0" x="557.0" y="1170.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_End" id="BPMNShape_NA_End">
+                <dc:Bounds height="32.0" width="32.0" x="727.0" y="1184.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_ErrStart" id="BPMNShape_NA_ErrStart">
+                <dc:Bounds height="32.0" width="32.0" x="297.0" y="1339.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_ErrLog" id="BPMNShape_NA_ErrLog">
+                <dc:Bounds height="60.0" width="100.0" x="347.0" y="1325.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_ErrEnd" id="BPMNShape_NA_ErrEnd">
+                <dc:Bounds height="32.0" width="32.0" x="497.0" y="1339.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Notify" id="BPMNShape_Participant_Notify">
+                <dc:Bounds height="330.0" width="800.0" x="250.0" y="1120.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="NA_ErrSub" id="BPMNShape_NA_ErrSub">
+                <dc:Bounds height="130.0" width="290.0" x="277.0" y="1290.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Mail" id="BPMNShape_Participant_Mail">
+                <dc:Bounds height="140.0" width="100.0" x="557.0" y="1490.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNEdge bpmnElement="SF_L_Send_End" id="BPMNEdge_SF_L_Send_End" sourceElement="BPMNShape_ST_SendDLQ" targetElement="BPMNShape_PC_Notify">
+                <di:waypoint x="922.0" xsi:type="dc:Point" y="760.0"/>
+                <di:waypoint x="972.0" xsi:type="dc:Point" y="760.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_L_Notify_End" id="BPMNEdge_SF_L_Notify_End" sourceElement="BPMNShape_PC_Notify" targetElement="BPMNShape_LS_End">
+                <di:waypoint x="1072.0" xsi:type="dc:Point" y="760.0"/>
+                <di:waypoint x="1122.0" xsi:type="dc:Point" y="760.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="NA_F0" id="BPMNEdge_NA_F0" sourceElement="BPMNShape_NA_Start" targetElement="BPMNShape_NA_Build">
+                <di:waypoint x="309.0" xsi:type="dc:Point" y="1200.0"/>
+                <di:waypoint x="337.0" xsi:type="dc:Point" y="1200.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="NA_F1" id="BPMNEdge_NA_F1" sourceElement="BPMNShape_NA_Build" targetElement="BPMNShape_NA_GwSend">
+                <di:waypoint x="437.0" xsi:type="dc:Point" y="1200.0"/>
+                <di:waypoint x="477.0" xsi:type="dc:Point" y="1200.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="NA_FSend" id="BPMNEdge_NA_FSend" sourceElement="BPMNShape_NA_GwSend" targetElement="BPMNShape_NA_Mail">
+                <di:waypoint x="517.0" xsi:type="dc:Point" y="1200.0"/>
+                <di:waypoint x="557.0" xsi:type="dc:Point" y="1200.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="NA_F4" id="BPMNEdge_NA_F4" sourceElement="BPMNShape_NA_Mail" targetElement="BPMNShape_NA_End">
+                <di:waypoint x="657.0" xsi:type="dc:Point" y="1200.0"/>
+                <di:waypoint x="727.0" xsi:type="dc:Point" y="1200.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="NA_FNoSend" id="BPMNEdge_NA_FNoSend" sourceElement="BPMNShape_NA_GwSend" targetElement="BPMNShape_NA_End">
+                <di:waypoint x="497.0" xsi:type="dc:Point" y="1220.0"/>
+                <di:waypoint x="497.0" xsi:type="dc:Point" y="1260.0"/>
+                <di:waypoint x="743.0" xsi:type="dc:Point" y="1260.0"/>
+                <di:waypoint x="743.0" xsi:type="dc:Point" y="1216.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="NA_EF1" id="BPMNEdge_NA_EF1" sourceElement="BPMNShape_NA_ErrStart" targetElement="BPMNShape_NA_ErrLog">
+                <di:waypoint x="329.0" xsi:type="dc:Point" y="1355.0"/>
+                <di:waypoint x="347.0" xsi:type="dc:Point" y="1355.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="NA_EF2" id="BPMNEdge_NA_EF2" sourceElement="BPMNShape_NA_ErrLog" targetElement="BPMNShape_NA_ErrEnd">
+                <di:waypoint x="447.0" xsi:type="dc:Point" y="1355.0"/>
+                <di:waypoint x="497.0" xsi:type="dc:Point" y="1355.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Mail" id="BPMNEdge_MessageFlow_Mail" sourceElement="BPMNShape_NA_Mail" targetElement="BPMNShape_Participant_Mail">
+                <di:waypoint x="607.0" xsi:type="dc:Point" y="1230.0"/>
+                <di:waypoint x="607.0" xsi:type="dc:Point" y="1490.0"/>
+            </bpmndi:BPMNEdge>
+        </bpmndi:BPMNPlane>
+    </bpmndi:BPMNDiagram>
+</bpmn2:definitions>

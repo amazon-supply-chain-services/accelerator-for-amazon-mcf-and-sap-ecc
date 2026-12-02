@@ -1,0 +1,23 @@
+<rfc:BAPI_PO_CHANGE xmlns:rfc='urn:sap-com:document:sap:rfc:functions'>
+  <PURCHASEORDER>4500022894</PURCHASEORDER>
+  <POTEXTHEADER>
+    <item>
+      <TEXT_ID>F01</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL> </FORMAT_COL>
+      <TEXT_LINE>FAILURE</TEXT_LINE>
+    </item>
+    <item>
+      <TEXT_ID>F02</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL> </FORMAT_COL>
+      <TEXT_LINE>56461bd5-7402-4bd7-8d1c-77d2c9fd809a</TEXT_LINE>
+    </item>
+    <item>
+      <TEXT_ID>F16</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL>*</FORMAT_COL>
+      <TEXT_LINE>COMPLETE|DRAFT|2 CONSTRAINTS; 1st INBOUND_INTERVAL_TIME_RESTRICTION: Inbound interval violates time constraints. startTime must be a</TEXT_LINE>
+    </item>
+  </POTEXTHEADER>
+</rfc:BAPI_PO_CHANGE>

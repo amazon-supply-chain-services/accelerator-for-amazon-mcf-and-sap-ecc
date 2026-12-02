@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Thu Oct 29 21:00:00 UTC 2026
+description=Receive Inbound Shipment Notifications (ISN) from SQS and store them unchanged in the ISN JMS queue for the queue reader

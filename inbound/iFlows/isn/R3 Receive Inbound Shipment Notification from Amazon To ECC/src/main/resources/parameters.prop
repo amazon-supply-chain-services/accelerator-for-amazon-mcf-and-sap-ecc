@@ -1,0 +1,25 @@
+#Thu Oct 29 21:00:00 UTC 2026
+ISN\ ProcessDirect\ Address=/MCF/Inbound/ShipmentNotification
+ISN\ Dedup\ Store\ Name=ISN_DEDUP
+ISN\ Dedup\ Retention\ Days=7
+ISN\ GM\ Code=01
+ISN\ Movement\ Type=101
+ISN\ Reversal\ Movement\ Type=102
+ISN\ Movement\ Indicator=B
+ISN\ Default\ Storage\ Location=0002
+ISN\ Posting\ Date\ Mode=today
+ISN\ RFC\ Destination=ECC_RFC_ED3
+ISN\ Enable\ Logging=true
+ISN\ DLQ\ Name=ISN_JMS_DLQ
+ISN\ DLQ\ Access\ Type=Non-Exclusive
+ISN\ DLQ\ Retention\ Alert\ Days=2
+ISN\ DLQ\ Expiration\ Days=30
+ISN\ DLQ\ Compress=1
+ISN\ DLQ\ Encrypt=1
+ISN\ DLQ\ Transfer\ Exchange\ Properties=0
+ISN\ Alerts\ Enabled=true
+ISN\ SMTP\ Address=smtp.gmail.com\:587
+ISN\ Alert\ Credential\ Name=EmailAlert
+ISN\ Alert\ Mail\ From=alerts@example.com
+ISN\ Alert\ Mail\ To=alerts@example.com
+ISN\ Alert\ Subject\ Prefix=[UIB ISN]

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>marketplaceId</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>marketplace id</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>facilityMap</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>ship-to customer number (KUNNR, 10 digits) = Amazon facility, comma separated</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>spapiInboundPlansUrl</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>SP-API inbound-plans full URL (base+path+version)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>inboundConfigurationId</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>config id header</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>dataStoreName</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Data Store</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>dataStoreExpiryDays</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>entry TTL</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>SP_API_Token_Address</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>LWA token endpoint</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>SP_API_Token_Method</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>LWA token HTTP method</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>pd_SubmitInboundPlan</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>Selling Partner API Security Parameter</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>Selling Partner API Security Material</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>Grant Type</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>API Auth Header Key</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>defaultPhoneNumber</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>httpRetryOnConnectionFailure</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>HTTP: retry failed requests (true/false)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>httpRetryIterations</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>HTTP: retry iterations</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>httpRetryIntervalSeconds</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>HTTP: retry interval in seconds</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>httpRetryResponseCodes</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>HTTP: error response codes that trigger a retry (300-599, comma separated)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdAction</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>PO header text id: action</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdPlanId</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>PO header text id: plan id</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdStatusMsg</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>PO header text id: status line</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>eccRfcDestination</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>SAP RFC destination</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>classByHttpStatus</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>HTTP status to class F, T or R (comma separated status:class)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>classByErrorCode</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Amazon error code to class F, T or R; checked before the status</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>planDlqClasses</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Classes parked in the DLQ (F, T, R); R means retry-exhausted; empty parks nothing</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertsEnabled</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Master switch for notification emails (true/false)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>smtpAddress</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>SMTP host and port of the Mail receiver (STARTTLS)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertCredentialName</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Security Material alias (user and password) of the Mail receiver</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertMailFrom</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Sender address of notification emails</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertMailToFunctional</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Recipients of class F notifications and information notices</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertMailToTechnical</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Recipients of class T notifications</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertSubjectPrefix</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Prefix of every notification subject</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>planJmsDlq</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>JMS queue for parked final failures</description>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="Receiver1" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::httpAddressWithoutQuery" attribute_uilabel="Address" param_key="SP_API_Token_Address"/><reference attribute_category="Sender1" attribute_id="ctype::Adapter/cname::ProcessDirect/vendor::SAP/version::1.1.2/attrId::address" attribute_uilabel="Address" param_key="pd_SubmitInboundPlan"/><reference attribute_category="Receiver3" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::httpAddressWithoutQuery" attribute_uilabel="Address" param_key="spapiInboundPlansUrl"/><reference attribute_category="Receiver2" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::httpAddressWithoutQuery" attribute_uilabel="Address" param_key="spapiInboundPlansUrl"/><reference attribute_category="Receiver1" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryOnConnectionFailure" attribute_uilabel="Retry Failed Requests" param_key="httpRetryOnConnectionFailure"/><reference attribute_category="Receiver1" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryIteration" attribute_uilabel="Retry Iterations" param_key="httpRetryIterations"/><reference attribute_category="Receiver1" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryInterval" attribute_uilabel="Retry Interval (in seconds)" param_key="httpRetryIntervalSeconds"/><reference attribute_category="Receiver1" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::httpErrorResponseCodes" attribute_uilabel="HTTP Error Response Codes" param_key="httpRetryResponseCodes"/><reference attribute_category="Receiver2" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryOnConnectionFailure" attribute_uilabel="Retry Failed Requests" param_key="httpRetryOnConnectionFailure"/><reference attribute_category="Receiver2" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryIteration" attribute_uilabel="Retry Iterations" param_key="httpRetryIterations"/><reference attribute_category="Receiver2" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryInterval" attribute_uilabel="Retry Interval (in seconds)" param_key="httpRetryIntervalSeconds"/><reference attribute_category="Receiver2" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::httpErrorResponseCodes" attribute_uilabel="HTTP Error Response Codes" param_key="httpRetryResponseCodes"/><reference attribute_category="Receiver3" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryOnConnectionFailure" attribute_uilabel="Retry Failed Requests" param_key="httpRetryOnConnectionFailure"/><reference attribute_category="Receiver3" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryIteration" attribute_uilabel="Retry Iterations" param_key="httpRetryIterations"/><reference attribute_category="Receiver3" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::retryInterval" attribute_uilabel="Retry Interval (in seconds)" param_key="httpRetryIntervalSeconds"/><reference attribute_category="Receiver3" attribute_id="ctype::AdapterVariant/cname::HTTP/tp::HTTP/mp::None/direction::Receiver/version::1.22.1/attrId::httpErrorResponseCodes" attribute_uilabel="HTTP Error Response Codes" param_key="httpRetryResponseCodes"/><reference attribute_category="SAP_PlanId" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_Failure" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="Mail" attribute_id="ctype::AdapterVariant/cname::Mail/tp::SMTP/mp::None/direction::Receiver/version::1.13.0/attrId::server" attribute_uilabel="Address" param_key="smtpAddress"/><reference attribute_category="Mail" attribute_id="ctype::AdapterVariant/cname::Mail/tp::SMTP/mp::None/direction::Receiver/version::1.13.0/attrId::user" attribute_uilabel="Credential Name" param_key="alertCredentialName"/><reference attribute_category="PlanDLQ" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::QueueName_outbound" attribute_uilabel="Queue Name" param_key="planJmsDlq"/></param_references></parameters>

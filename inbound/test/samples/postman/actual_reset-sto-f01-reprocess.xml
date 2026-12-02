@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rfc:BAPI_PO_CHANGE
+  xmlns:rfc="urn:sap-com:document:sap:rfc:functions">
+
+  <!-- ═══════════════════════════════════════════════════
+       STO Number — confirmed from EKKO RFC response
+       ═══════════════════════════════════════════════════ -->
+  <PURCHASEORDER>4500022894</PURCHASEORDER>
+
+   
+
+  <POTEXTHEADER>
+    <item>
+      <TEXT_ID>F01</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL> </FORMAT_COL>
+      <TEXT_LINE>REPROCESS</TEXT_LINE>
+    </item>
+  
+  </POTEXTHEADER>
+
+ 
+
+</rfc:BAPI_PO_CHANGE>

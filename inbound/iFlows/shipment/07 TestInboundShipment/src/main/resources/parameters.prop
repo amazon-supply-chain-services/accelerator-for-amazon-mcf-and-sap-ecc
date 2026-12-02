@@ -1,0 +1,3 @@
+#Thu Oct 29 00:20:00 UTC 2026
+pd_CreateInboundShipmentFromDelivery=/inboundshipment/create
+testHttpPath=/inboundshipment/test

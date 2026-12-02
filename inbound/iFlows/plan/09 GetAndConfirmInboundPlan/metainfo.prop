@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 23 18:00:00 UTC 2026
+description=Per entry flow, called by PollInboundPlan once for every Data Store entry through ProcessDirect, so Monitor has one run per STO. Async state resolution and SAP writeback. A terminal outcome sends one email (CONSTRAINT and CLOSED to the functional group, TIMEOUT to the technical group, warnings as an optional information notice); a plan that cannot be read notifies once per case through the ALERT_DEDUP Data Store. The Exception Subprocess does not delete the Data Store entry.

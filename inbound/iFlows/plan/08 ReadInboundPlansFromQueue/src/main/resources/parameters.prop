@@ -1,0 +1,13 @@
+#Mon Nov 09 12:00:00 UTC 2026
+alertCredentialName=EmailAlert
+alertMailFrom=alerts@example.com
+alertMailToTechnical=alerts@example.com
+alertSubjectPrefix=[UIB Plan]
+alertsEnabled=true
+pd_SubmitInboundPlan=/inbound/submit
+planJmsExponentialBackoff=1
+planJmsMaxRetryInterval=60
+planJmsQueue=PLAN_JMS01
+planJmsRetryCount=3
+planJmsRetryInterval=2
+smtpAddress=smtp.gmail.com\:587

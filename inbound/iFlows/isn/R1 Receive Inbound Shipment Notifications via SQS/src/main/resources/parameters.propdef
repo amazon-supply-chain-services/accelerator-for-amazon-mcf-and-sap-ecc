@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>ISN Queue Name</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN SQS Account Number</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN Region Name</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN SQS Access Key</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN SQS Secret Key</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN SQS Max Messages</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN SQS Poll Delay</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN SQS Visibility Timeout</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN SQS Wait Time Seconds</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN JMS Queue Name</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN JMS Access Type</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN JMS Expiration Days</name>
+    <type>xsd:integer</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN JMS Retention Alert Days</name>
+    <type>xsd:integer</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN JMS Compress</name>
+    <type>xsd:boolean</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata>
+      <isCombobox>false</isCombobox>
+    </additionalMetadata>
+  </parameter><parameter>
+    <key/>
+    <name>ISN JMS Encrypt</name>
+    <type>xsd:boolean</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata>
+      <isCombobox>false</isCombobox>
+    </additionalMetadata>
+  </parameter><parameter>
+    <key/>
+    <name>ISN JMS Transfer Exchange Properties</name>
+    <type>xsd:boolean</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata>
+      <isCombobox>false</isCombobox>
+    </additionalMetadata>
+  </parameter><parameter>
+    <key/>
+    <name>ISN Enable Logging</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ISN Log Title</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::sqsWaitTimeSeconds" attribute_uilabel="Wait Time (in sec)" param_key="ISN SQS Wait Time Seconds"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::queueName" attribute_uilabel="Queue Name" param_key="ISN Queue Name"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::accountNumber" attribute_uilabel="Account Number" param_key="ISN SQS Account Number"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::delay" attribute_uilabel="Polling Interval (in ms)" param_key="ISN SQS Poll Delay"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::secretKey" attribute_uilabel="Secret Key Alias" param_key="ISN SQS Secret Key"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::accessKey" attribute_uilabel="Access Key Alias" param_key="ISN SQS Access Key"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::regionName" attribute_uilabel="Region Name" param_key="ISN Region Name"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::sqsMaxNumberOfMessages" attribute_uilabel="Max Number of Messages" param_key="ISN SQS Max Messages"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::sqsVisibilityTimeout" attribute_uilabel="Visibility Timeout (in sec)" param_key="ISN SQS Visibility Timeout"/><reference attribute_category="ISNQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::QueueName_outbound" attribute_uilabel="Queue Name" param_key="ISN JMS Queue Name"/><reference attribute_category="ISNQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::EncryptMessage" attribute_uilabel="Encrypt Stored Message" param_key="ISN JMS Encrypt"/><reference attribute_category="ISNQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::RetentionThresholdAlerting" attribute_uilabel="Retention Threshold for Alerting (in d)" param_key="ISN JMS Retention Alert Days"/><reference attribute_category="ISNQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::ExpirationPeriod" attribute_uilabel="Expiration Period (in d)" param_key="ISN JMS Expiration Days"/><reference attribute_category="ISNQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::UseMessageCompression" attribute_uilabel="Compress Stored Message" param_key="ISN JMS Compress"/><reference attribute_category="ISNQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::TransferExchangeProperties" attribute_uilabel="Transfer Exchange Properties" param_key="ISN JMS Transfer Exchange Properties"/><reference attribute_category="ISNQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::AccessType" attribute_uilabel="Access Type" param_key="ISN JMS Access Type"/></param_references></parameters>

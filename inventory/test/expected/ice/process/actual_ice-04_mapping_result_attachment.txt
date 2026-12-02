@@ -1,0 +1,8 @@
+ChangeId: a0c5ce82d66e0d32079fbc321db8fde05ad557
+Value Mapping: AmazonICE/ICE_MOVE_TYPE -> SAP/MOVE_TYPE, AmazonICE/ICE_MOVE_REAS -> SAP/MOVE_REAS
+Items: 1, mapped: 1, skipped: 0
+Outcome: 1 item(s) go to BAPI_GOODSMVT_CREATE
+
+Item 1: EventId=a0c5ce82d66e0d32079fbc321db8fde05ad4
+  key: FOUND|FC_PROCESS|FC|DEFECTIVE|+
+  result: MAPPED, MOVE_TYPE=322 MOVE_REAS=(none) MATERIAL=TG602 QTY=1

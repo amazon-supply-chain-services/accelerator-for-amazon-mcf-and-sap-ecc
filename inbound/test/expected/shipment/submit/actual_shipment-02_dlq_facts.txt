@@ -1,0 +1,8 @@
+ShipmentErrorType: FUNCTIONAL
+ShipmentErrorText: Submit failed: HTTP operation failed invoking https://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-shipments with statusCode: 400
+ShipmentErrorCode: BadRequestError
+ShipmentHttpStatus: 400
+ShipmentVbeln: 0080018973
+ShipmentRetries: 0
+ShipmentFailedAt: 2026-11-23T17:36:44Z
+ShipmentMonitorId: AGsEeaUTJPl-HZp6RtF9sfAwWO8d

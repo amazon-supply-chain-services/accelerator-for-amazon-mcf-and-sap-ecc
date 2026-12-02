@@ -1,0 +1,6 @@
+#Tue Oct 27 21:31:30 UTC 2026
+eccRfcDestination=ECC_RFC_ED3
+pd_BuildInboundPlanIDoc=/inbound/build
+pd_CreateInboundPlanFromSTO=/inbound/create
+planJmsQueue=PLAN_JMS01
+textIdAction=F01

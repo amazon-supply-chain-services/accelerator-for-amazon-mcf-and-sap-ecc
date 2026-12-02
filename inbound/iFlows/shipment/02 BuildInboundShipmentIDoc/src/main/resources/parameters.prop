@@ -1,0 +1,14 @@
+#Wed Oct 28 23:30:00 UTC 2026
+defaultDimUnit=CM
+defaultRegion=HE
+eccRfcDestination=ECC_RFC_ED3
+facilityCountry=US
+marketplaceId=ATVPDKIKX0DER
+pd_BuildInboundShipmentIDoc=/inboundshipment/build
+receivingPlant=1200
+scacMap=UPS=UPSN,FEDEX=FDXE,DHL=DHLC,USPS=USPS
+shipModeMap=01=FULL_TRUCK_LOAD,02=SMALL_PARCEL,03=LESS_THAN_TRUCK_LOAD
+textIdAction=0001
+textIdPlanAction=F01
+textIdPlanId=F02
+textIdShipmentId=0003

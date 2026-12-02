@@ -1,0 +1,53 @@
+plugins {
+    id 'groovy'
+}
+
+/*
+ * Offline test harness for the Inventory Change Event (ICE) flows R1 to R4 (Amazon MCF to SAP ECC goods movements).
+ *
+ * Runs entirely offline: no SAP BTP / CPI runtime, no SAP ECC, no Amazon, no network.
+ * The tests load the REAL Groovy scripts from the iFlow folders and run them against a local stub of the CPI
+ * Message class, with recorded (actual_) or hand-written (synth_) fixtures in place of SAP and Amazon.
+ * The Value Mapping is the shipped artifact (inventory/iFlows/ICE Value Mapping/value_mapping.xml) read by a stand-in of the CPI ValueMappingApi.
+ *
+ * Requires a JDK 17 to 21 and, the first time only, access to Maven Central for Groovy and JUnit.
+ * Run with:  ./gradlew test
+ */
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.apache.groovy:groovy:4.0.22'
+    testImplementation 'org.apache.groovy:groovy-json:4.0.22'
+    testImplementation 'org.apache.groovy:groovy-xml:4.0.22'
+    testImplementation 'org.apache.groovy:groovy-dateutil:4.0.22'   // Date.format(String) in transformInventoryChange.groovy; the tenant runs that script, so it has this
+
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+/*
+ * Where the iFlow folders are: the only repository-specific path in the harness.
+ * This folder is inventory/test, so the flows are in ../iFlows; change the path when the flows move.
+ */
+def flowRoots = [
+    ice: file('../iFlows'),
+]
+
+test {
+    useJUnitPlatform()
+    systemProperty 'samples.dir', file('samples').absolutePath
+    systemProperty 'expected.dir', file('expected').absolutePath
+    systemProperty 'collection.dir', file('script-collection').absolutePath
+    systemProperty 'valuemapping.file', file('../iFlows/ICE Value Mapping/value_mapping.xml').absolutePath
+    flowRoots.each { feature, dir -> systemProperty "flows.${feature}", dir.absolutePath }
+    reports.junitXml.outputPerTestCase = true   // each test's output (its "fixture:" lines) in its own testcase, for tools/write_test_results.py
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+        exceptionFormat 'full'
+        showStandardStreams = true
+    }
+}

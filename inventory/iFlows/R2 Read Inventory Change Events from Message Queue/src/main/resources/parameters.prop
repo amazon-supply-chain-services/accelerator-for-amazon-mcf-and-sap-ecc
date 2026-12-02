@@ -1,0 +1,19 @@
+#Fri Oct 30 21:00:00 UTC 2026
+ICE\ JMS\ Queue\ Name=ICE_JMS01
+ICE\ JMS\ Access\ Type=Non-Exclusive
+ICE\ JMS\ Concurrent\ Processes=1
+ICE\ JMS\ Retry\ Interval=2
+ICE\ JMS\ Exponential\ Backoff=1
+ICE\ JMS\ Max\ Retry\ Interval=60
+ICE\ JMS\ Sender\ DLQ=1
+ICE\ JMS\ Retry\ Count=3
+ICE\ DLQ\ Name=ICE_JMS_DLQ
+ICE\ DLQ\ Access\ Type=Non-Exclusive
+ICE\ DLQ\ Retention\ Alert\ Days=2
+ICE\ DLQ\ Expiration\ Days=30
+ICE\ DLQ\ Compress=1
+ICE\ DLQ\ Encrypt=1
+ICE\ DLQ\ Transfer\ Exchange\ Properties=0
+ICE\ ProcessDirect\ Address=/MCF/Inventory/ChangeEvent
+ICE\ Log\ Title=ICEIncoming
+ICE\ Enable\ Logging=true

@@ -1,0 +1,34 @@
+#Wed Oct 28 05:25:47 UTC 2026
+API\ Auth\ Header\ Key=x-amz-access-token
+Grant\ Type=refresh_token
+SP_API_Token_Address=https\://api.amazon.com/auth/o2/token
+SP_API_Token_Method=POST
+Selling\ Partner\ API\ Security\ Material=Amazon_SP_REST_Credentials_UIB
+Selling\ Partner\ API\ Security\ Parameter=Amazon_SP_REST_Refresh_Token_UIB
+alertCredentialName=EmailAlert
+alertMailFrom=alerts@example.com
+alertMailToFunctional=alerts@example.com
+alertMailToTechnical=alerts@example.com
+alertSubjectPrefix=[UIB Plan]
+alertsEnabled=true
+classByErrorCode=ResourceLocked\:R,ResourceExists\:F
+classByHttpStatus=400\:F,401\:T,403\:T,404\:F,409\:F,413\:F,422\:F,429\:R,500\:R,503\:R
+dataStoreExpiryDays=7
+dataStoreName=INBOUND_PLANS
+defaultPhoneNumber=5101234567
+eccRfcDestination=ECC_RFC_ED3
+facilityMap=0000001187=BNA6,0000001188=BNA7
+httpRetryIntervalSeconds=15
+httpRetryIterations=3
+httpRetryOnConnectionFailure=true
+httpRetryResponseCodes=429,503
+inboundConfigurationId=0123456789
+marketplaceId=ATVPDKIKX0DER
+pd_SubmitInboundPlan=/inbound/submit
+planDlqClasses=F,T,R
+planJmsDlq=PLAN_DLQ01
+smtpAddress=smtp.gmail.com\:587
+spapiInboundPlansUrl=https\://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-plans
+textIdAction=F01
+textIdPlanId=F02
+textIdStatusMsg=F16

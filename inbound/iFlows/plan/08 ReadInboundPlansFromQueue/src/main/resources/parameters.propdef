@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>planJmsQueue</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>JMS queue that carries the IDoc to ReadInboundPlansFromQueue</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>planJmsRetryCount</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Redeliveries after the first attempt; total attempts = count + 1</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>planJmsRetryInterval</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Minutes before the first redelivery</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>planJmsExponentialBackoff</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>1 doubles the wait on each redelivery</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>planJmsMaxRetryInterval</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Cap on the wait, in minutes</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>pd_SubmitInboundPlan</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertsEnabled</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Master switch for notification emails (true/false)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>smtpAddress</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>SMTP host and port of the Mail receiver (STARTTLS)</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertCredentialName</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Security Material alias (user and password) of the Mail receiver</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertMailFrom</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Sender address of notification emails</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertMailToTechnical</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Recipients of class T notifications</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>alertSubjectPrefix</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Prefix of every notification subject</description>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="InternalSystem" attribute_id="ctype::Adapter/cname::ProcessDirect/vendor::SAP/version::1.1.2/attrId::address" attribute_uilabel="Address" param_key="pd_SubmitInboundPlan"/><reference attribute_category="JMS_Sender" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.4.0/attrId::QueueName_inbound" attribute_uilabel="" param_key="planJmsQueue"/><reference attribute_category="JMS_Sender" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.4.0/attrId::RetryInterval" attribute_uilabel="" param_key="planJmsRetryInterval"/><reference attribute_category="JMS_Sender" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.4.0/attrId::ExponentialBackoff" attribute_uilabel="" param_key="planJmsExponentialBackoff"/><reference attribute_category="JMS_Sender" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.4.0/attrId::MaxRetryInterval" attribute_uilabel="" param_key="planJmsMaxRetryInterval"/><reference attribute_category="Mail" attribute_id="ctype::AdapterVariant/cname::Mail/tp::SMTP/mp::None/direction::Receiver/version::1.13.0/attrId::server" attribute_uilabel="Address" param_key="smtpAddress"/><reference attribute_category="Mail" attribute_id="ctype::AdapterVariant/cname::Mail/tp::SMTP/mp::None/direction::Receiver/version::1.13.0/attrId::user" attribute_uilabel="Credential Name" param_key="alertCredentialName"/></param_references></parameters>

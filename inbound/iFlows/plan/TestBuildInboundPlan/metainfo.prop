@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Wed Oct 28 05:41:04 UTC 2026
+description=Test-only HTTPS entry\: POST {"ebeln"} -> BuildInboundPlanIDoc only; returns the builder response (qualifies, operation, IDoc). No lock, no Amazon call.

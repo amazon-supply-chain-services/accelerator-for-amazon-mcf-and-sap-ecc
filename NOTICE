@@ -15,11 +15,14 @@ The ECC interface layer (RFC/BAPI connectivity) is original
 work by Amazon.
 
 Test Harness
-  - The offline test harness under test/ includes an original, minimal
-    re-implementation of the SAP CPI script API shape (the class
+  - The offline test harnesses under outbound/test/, inbound/test/ and
+    inventory/test/ include an original, minimal re-implementation of the SAP
+    CPI script API shape (the class
     com.sap.gateway.ip.core.customdev.util.Message and the messageLogFactory
-    binding) solely to execute the transformation scripts locally without the
-    SAP BTP Cloud Integration runtime.
+    binding; the inbound and inventory harnesses also reproduce the shape of
+    com.sap.it.api.ITApiFactory, the secure store and value mapping API
+    interfaces the scripts call) solely to execute the transformation scripts
+    locally without the SAP BTP Cloud Integration runtime.
   - Only the class/API name and method signatures are reproduced (as required
     for the scripts to compile); the implementation is entirely original Amazon
     work. No SAP-authored code or SAP libraries are included or redistributed.

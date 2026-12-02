@@ -1,0 +1,1 @@
+HTTP operation failed invoking https://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-shipments with statusCode: 400

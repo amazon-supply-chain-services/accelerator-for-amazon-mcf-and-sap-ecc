@@ -1,0 +1,18 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: 01 InboundShipmentScheduler
+Bundle-SymbolicName: InboundShipmentScheduler
+Bundle-Version: 1.0.0
+SAP-BundleType: IntegrationFlow
+SAP-NodeType: IFLMAP
+SAP-RuntimeProfile: iflmap
+Import-Package: com.sap.esb.application.services.cxf.interceptor,com.sap
+ .esb.security,org.apache.camel,org.apache.camel.builder,org.apache.came
+ l.model,org.slf4j,org.osgi.framework,org.osgi.service.blueprint,com.sap
+ .esb.camel.endpoint.configurator.api
+Origin-Bundle-Name: 01 InboundShipmentScheduler
+Origin-Bundle-SymbolicName: InboundShipmentScheduler
+Require-Capability: scriptcollection.Reusable_Groovy_Scripts_for_Amazon_
+ accelerators_Inbound;resolution:=optional;bundleType:String="ScriptColl
+ ection";source:String="reference"
+

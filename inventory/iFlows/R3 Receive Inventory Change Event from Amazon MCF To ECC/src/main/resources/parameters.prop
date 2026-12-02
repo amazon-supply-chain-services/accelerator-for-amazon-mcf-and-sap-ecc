@@ -1,0 +1,19 @@
+#Fri Oct 30 21:00:00 UTC 2026
+ICE\ ProcessDirect\ Address=/MCF/Inventory/ChangeEvent
+ICE_Default_Plant=1200
+ICE_Default_Storage_Location=0002
+ICE_Default_GM_Code=04
+ICE_Entry_UOM=ST
+ICE_Default_Header_Text=Amazon ICE Inventory Adjustment
+ICE_Posting_Date_Mode=today
+ICE\ Dedup\ Store\ Name=ICE_DEDUP
+ICE\ Dedup\ Retention\ Days=7
+ICE\ RFC\ Destination=ECC_RFC_ED3
+ICE\ Enable\ Logging=true
+ICE\ DLQ\ Name=ICE_JMS_DLQ
+ICE\ DLQ\ Access\ Type=Non-Exclusive
+ICE\ DLQ\ Retention\ Alert\ Days=2
+ICE\ DLQ\ Expiration\ Days=30
+ICE\ DLQ\ Compress=1
+ICE\ DLQ\ Encrypt=1
+ICE\ DLQ\ Transfer\ Exchange\ Properties=0

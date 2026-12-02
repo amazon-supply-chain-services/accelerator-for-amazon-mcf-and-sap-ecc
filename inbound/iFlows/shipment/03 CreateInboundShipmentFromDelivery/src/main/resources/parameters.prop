@@ -1,0 +1,6 @@
+#Wed Oct 28 23:40:00 UTC 2026
+eccRfcDestination=ECC_RFC_ED3
+pd_BuildInboundShipmentIDoc=/inboundshipment/build
+pd_CreateInboundShipmentFromDelivery=/inboundshipment/create
+shipmentJmsQueue=SHIPMENT_JMS01
+textIdAction=0001

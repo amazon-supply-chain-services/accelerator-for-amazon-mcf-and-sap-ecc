@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Fri Oct 30 21:00:00 UTC 2026
+description=Receive Inventory Change Events (ICE) from SQS and store them unchanged in the ICE JMS queue for the queue reader

@@ -1,0 +1,50 @@
+<rfc:BAPI_PO_CHANGE xmlns:rfc='urn:sap-com:document:sap:rfc:functions'>
+  <PURCHASEORDER>4500022894</PURCHASEORDER>
+  <POHEADER>
+    <REF_1>FBA19Y4JXGLD</REF_1>
+  </POHEADER>
+  <POHEADERX>
+    <REF_1>X</REF_1>
+  </POHEADERX>
+  <POTEXTHEADER>
+    <item>
+      <TEXT_ID>F01</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL> </FORMAT_COL>
+      <TEXT_LINE>COMPLETE</TEXT_LINE>
+    </item>
+    <item>
+      <TEXT_ID>F02</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL> </FORMAT_COL>
+      <TEXT_LINE>56461bd5-7402-4bd7-8d1c-77d2c9fd809a</TEXT_LINE>
+    </item>
+    <item>
+      <TEXT_ID>F16</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL>*</FORMAT_COL>
+      <TEXT_LINE>COMPLETE|CONFIRMED|</TEXT_LINE>
+    </item>
+  </POTEXTHEADER>
+  <POTEXTITEM>
+    <item>
+      <PO_ITEM>00010</PO_ITEM>
+      <TEXT_ID>F02</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL> </FORMAT_COL>
+      <TEXT_LINE>lineItem_a5ea5985-f5b8-49f8-a512-6c714e6b7ff7</TEXT_LINE>
+    </item>
+  </POTEXTITEM>
+  <POITEM>
+    <item>
+      <PO_ITEM>00010</PO_ITEM>
+      <BLOCK_IND></BLOCK_IND>
+    </item>
+  </POITEM>
+  <POITEMX>
+    <item>
+      <PO_ITEM>00010</PO_ITEM>
+      <BLOCK_IND>X</BLOCK_IND>
+    </item>
+  </POITEMX>
+</rfc:BAPI_PO_CHANGE>

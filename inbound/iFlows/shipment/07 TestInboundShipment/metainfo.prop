@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Thu Oct 29 00:20:00 UTC 2026
+description=Test-only HTTPS entry\: POST {"vbeln"} -> CreateInboundShipmentFromDelivery (full path, sets the lock). Exception Subprocess logs via logException.

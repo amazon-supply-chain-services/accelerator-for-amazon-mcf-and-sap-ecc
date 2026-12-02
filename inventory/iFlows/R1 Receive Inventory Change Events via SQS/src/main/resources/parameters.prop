@@ -1,0 +1,19 @@
+#Fri Oct 30 21:00:00 UTC 2026
+ICE\ Queue\ Name=Test-Merchant0-ICE2
+ICE\ SQS\ Account\ Number=123456789012
+ICE\ Region\ Name=us-east-2
+ICE\ SQS\ Access\ Key=sqsalias_isenguard
+ICE\ SQS\ Secret\ Key=sqssecret_isenguard
+ICE\ SQS\ Max\ Messages=10
+ICE\ SQS\ Poll\ Delay=60000
+ICE\ SQS\ Visibility\ Timeout=30
+ICE\ SQS\ Wait\ Time\ Seconds=20
+ICE\ JMS\ Queue\ Name=ICE_JMS01
+ICE\ JMS\ Access\ Type=Non-Exclusive
+ICE\ JMS\ Expiration\ Days=30
+ICE\ JMS\ Retention\ Alert\ Days=2
+ICE\ JMS\ Compress=1
+ICE\ JMS\ Encrypt=1
+ICE\ JMS\ Transfer\ Exchange\ Properties=0
+ICE\ Enable\ Logging=true
+ICE\ Log\ Title=ICEReceived

@@ -1,0 +1,5 @@
+#Tue Oct 27 22:36:40 UTC 2026
+amazonDocType=UB
+eccRfcDestination=ECC_RFC_ED3
+pd_CreateInboundPlanFromSTO=/inbound/create
+pollWindowMinutes=15

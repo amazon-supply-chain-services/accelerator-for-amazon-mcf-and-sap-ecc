@@ -1,0 +1,5 @@
+  Content-Type             : application/json
+  SAP-PASSPORT             : SHA256:721116277084f65699d163aecb7e7aa846c63fec7938c5dedc007b1bbb658a00
+  x-amz-access-token       : <REDACTED_ACCESS_TOKEN>
+  x-amzn-idempotency-token : 17352f4a-3e6b-4cc5-a186-bb75845cd68b
+  x-amzn-inbound-configuration-id: 0123456789

@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Wed Oct 28 23:50:00 UTC 2026
+description=Amazon-write boundary for ONE delivery\: parse the Delivery IDoc, LWA token, POST/PUT inbound-shipments, write 0003 on POST (RFC_SAVE_TEXT), then the Data Store entry. Exception Subprocess logs via logException.

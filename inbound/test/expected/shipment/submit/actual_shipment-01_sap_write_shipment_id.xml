@@ -1,0 +1,18 @@
+<rfc:RFC_SAVE_TEXT xmlns:rfc='urn:sap-com:document:sap:rfc:functions'>
+  <HEADER>
+    <TDOBJECT>VBBK</TDOBJECT>
+    <TDNAME>0080018970</TDNAME>
+    <TDID>0003</TDID>
+    <TDSPRAS>E</TDSPRAS>
+  </HEADER>
+  <TEXT_LINES>
+    <item>
+      <TDOBJECT>VBBK</TDOBJECT>
+      <TDNAME>0080018970</TDNAME>
+      <TDID>0003</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORMAT>*</TDFORMAT>
+      <TDLINE>a60285a7-a09e-44e9-95a6-0b57bc90c84e</TDLINE>
+    </item>
+  </TEXT_LINES>
+</rfc:RFC_SAVE_TEXT>

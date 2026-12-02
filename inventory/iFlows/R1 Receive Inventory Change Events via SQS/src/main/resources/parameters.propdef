@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>ICE Queue Name</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE SQS Account Number</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE Region Name</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE SQS Access Key</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE SQS Secret Key</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE SQS Max Messages</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE SQS Poll Delay</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE SQS Visibility Timeout</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE SQS Wait Time Seconds</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE JMS Queue Name</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE JMS Access Type</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE JMS Expiration Days</name>
+    <type>xsd:integer</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE JMS Retention Alert Days</name>
+    <type>xsd:integer</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE JMS Compress</name>
+    <type>xsd:boolean</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata>
+      <isCombobox>false</isCombobox>
+    </additionalMetadata>
+  </parameter><parameter>
+    <key/>
+    <name>ICE JMS Encrypt</name>
+    <type>xsd:boolean</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata>
+      <isCombobox>false</isCombobox>
+    </additionalMetadata>
+  </parameter><parameter>
+    <key/>
+    <name>ICE JMS Transfer Exchange Properties</name>
+    <type>xsd:boolean</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata>
+      <isCombobox>false</isCombobox>
+    </additionalMetadata>
+  </parameter><parameter>
+    <key/>
+    <name>ICE Enable Logging</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>ICE Log Title</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::sqsWaitTimeSeconds" attribute_uilabel="Wait Time (in sec)" param_key="ICE SQS Wait Time Seconds"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::queueName" attribute_uilabel="Queue Name" param_key="ICE Queue Name"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::accountNumber" attribute_uilabel="Account Number" param_key="ICE SQS Account Number"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::delay" attribute_uilabel="Polling Interval (in ms)" param_key="ICE SQS Poll Delay"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::secretKey" attribute_uilabel="Secret Key Alias" param_key="ICE SQS Secret Key"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::accessKey" attribute_uilabel="Access Key Alias" param_key="ICE SQS Access Key"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::regionName" attribute_uilabel="Region Name" param_key="ICE Region Name"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::sqsMaxNumberOfMessages" attribute_uilabel="Max Number of Messages" param_key="ICE SQS Max Messages"/><reference attribute_category="Sender" attribute_id="ctype::Adapter/cname::AmazonWebServices/vendor::rojoconsultancy.com/version::1.4.0/attrId::sqsVisibilityTimeout" attribute_uilabel="Visibility Timeout (in sec)" param_key="ICE SQS Visibility Timeout"/><reference attribute_category="ICEQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::QueueName_outbound" attribute_uilabel="Queue Name" param_key="ICE JMS Queue Name"/><reference attribute_category="ICEQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::EncryptMessage" attribute_uilabel="Encrypt Stored Message" param_key="ICE JMS Encrypt"/><reference attribute_category="ICEQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::RetentionThresholdAlerting" attribute_uilabel="Retention Threshold for Alerting (in d)" param_key="ICE JMS Retention Alert Days"/><reference attribute_category="ICEQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::ExpirationPeriod" attribute_uilabel="Expiration Period (in d)" param_key="ICE JMS Expiration Days"/><reference attribute_category="ICEQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::UseMessageCompression" attribute_uilabel="Compress Stored Message" param_key="ICE JMS Compress"/><reference attribute_category="ICEQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::TransferExchangeProperties" attribute_uilabel="Transfer Exchange Properties" param_key="ICE JMS Transfer Exchange Properties"/><reference attribute_category="ICEQueue" attribute_id="ctype::AdapterVariant/cname::JMS/tp::Not Applicable/mp::Not Applicable/direction::Receiver/version::1.6.3/attrId::AccessType" attribute_uilabel="Access Type" param_key="ICE JMS Access Type"/></param_references></parameters>

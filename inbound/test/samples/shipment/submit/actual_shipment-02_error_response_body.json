@@ -1,0 +1,9 @@
+{
+  "errors": [
+    {
+      "code": "BadRequestError",
+      "message": "Unsupported dimension unit: METER. Only INCH and CENTIMETER are supported.",
+      "details": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>dataStoreName</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Data Store name</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>pd_GetInboundShipment</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>PD addr per-entry flow GetInboundShipment</description>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="Receiver1" attribute_id="ctype::Adapter/cname::ProcessDirect/vendor::SAP/version::1.1.2/attrId::address" attribute_uilabel="Address" param_key="pd_GetInboundShipment"/></param_references></parameters>

@@ -1,0 +1,12 @@
+[UIB Plan] ACTION: STO 4500022894 - CONSTRAINT INBOUND_INTERVAL_TIME_RESTRICTION
+
+
+Action needed in SAP.
+
+STO: 4500022894
+Amazon plan id: 56461bd5-7402-4bd7-8d1c-77d2c9fd809a
+Problem: INBOUND_INTERVAL_TIME_RESTRICTION: Inbound interval violates time constraints. startTime must be a Sunday at T00:00:00Z (UTC) in the current week or a later week, and endTime must be the following Saturday at T00:00:00Z. Intervals that start in a previous week are rejected.
+  DESTINATION_RESTRICTION: Items lineItem_b73e1d07-d62d-432c-8cb8-39d337541633 are not eligible for destination BNA7 due to product restrictions. Select a destination that accepts these product types.
+What to do: correct the order in SAP, then set F01 to REPROCESS
+            (set F01 to blank when no plan was created).
+Monitor message id: AGsEjMxUkA3YO5vgoG1T3UnoAVph

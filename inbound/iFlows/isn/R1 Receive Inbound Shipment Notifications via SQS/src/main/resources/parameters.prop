@@ -1,0 +1,19 @@
+#Thu Oct 29 21:00:00 UTC 2026
+ISN\ Queue\ Name=Test-Merchant0-ISN
+ISN\ SQS\ Account\ Number=123456789012
+ISN\ Region\ Name=us-east-2
+ISN\ SQS\ Access\ Key=sqsalias_isenguard
+ISN\ SQS\ Secret\ Key=sqssecret_isenguard
+ISN\ SQS\ Max\ Messages=10
+ISN\ SQS\ Poll\ Delay=60000
+ISN\ SQS\ Visibility\ Timeout=30
+ISN\ SQS\ Wait\ Time\ Seconds=20
+ISN\ JMS\ Queue\ Name=ISN_JMS01
+ISN\ JMS\ Access\ Type=Non-Exclusive
+ISN\ JMS\ Expiration\ Days=30
+ISN\ JMS\ Retention\ Alert\ Days=2
+ISN\ JMS\ Compress=1
+ISN\ JMS\ Encrypt=1
+ISN\ JMS\ Transfer\ Exchange\ Properties=0
+ISN\ Enable\ Logging=true
+ISN\ Log\ Title=ISNReceived

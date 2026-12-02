@@ -1,0 +1,2896 @@
+<?xml version="1.0" encoding="UTF-8"?><bpmn2:definitions xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:ifl="http:///com.sap.ifl.model/Ifl.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Definitions_1">
+    <bpmn2:collaboration id="Collaboration_1" name="Default Collaboration">
+        <bpmn2:extensionElements>
+            <ifl:property>
+                <key>namespaceMapping</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>httpSessionHandling</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>accessControlMaxAge</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>returnExceptionToSender</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>log</key>
+                <value>All events</value>
+            </ifl:property>
+            <ifl:property>
+                <key>corsEnabled</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>exposedHeaders</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>componentVersion</key>
+                <value>1.2</value>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedHeaderList</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>ServerTrace</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedOrigins</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>accessControlAllowCredentials</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedHeaders</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>allowedMethods</key>
+                <value/>
+            </ifl:property>
+            <ifl:property>
+                <key>cmdVariantUri</key>
+                <value>ctype::IFlowVariant/cname::IFlowConfiguration/version::1.2.4</value>
+            </ifl:property>
+        </bpmn2:extensionElements>
+        <bpmn2:participant id="Participant_15" ifl:type="EndpointSender" name="Sender1">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>enableBasicAuthentication</key>
+                    <value>false</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointSender</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Texts" ifl:type="EndpointRecevier" name="SAP_Texts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_GetList" ifl:type="EndpointRecevier" name="SAP_GetList">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Ekpo" ifl:type="EndpointRecevier" name="SAP_Ekpo">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_PlanTexts" ifl:type="EndpointRecevier" name="SAP_PlanTexts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Vekp" ifl:type="EndpointRecevier" name="SAP_Vekp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Vttk" ifl:type="EndpointRecevier" name="SAP_Vttk">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Lfa1" ifl:type="EndpointRecevier" name="SAP_Lfa1">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Vepo" ifl:type="EndpointRecevier" name="SAP_Vepo">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_T001w" ifl:type="EndpointRecevier" name="SAP_T001w">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Adrc" ifl:type="EndpointRecevier" name="SAP_Adrc">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ifl:type</key>
+                    <value>EndpointRecevier</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:participant>
+        <bpmn2:participant id="Participant_Process_1" ifl:type="IntegrationProcess" name="Integration Process" processRef="Process_1">
+            <bpmn2:extensionElements/>
+        </bpmn2:participant>
+        <bpmn2:messageFlow id="MessageFlow_16" name="ProcessDirect" sourceRef="Participant_15" targetRef="StartEvent_1">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>ProcessDirect</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>address</key>
+                    <value>{{pd_BuildInboundShipmentIDoc}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Vendor</key>
+                    <value>SAP</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>ProcessDirect</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>Sender1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>Not Applicable</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::ProcessDirect/vendor::SAP/tp::Not Applicable/mp::Not Applicable/direction::Sender/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Not Applicable</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Sender</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_Texts" name="RFC" sourceRef="RR_Texts" targetRef="Participant_Texts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_Texts</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_GetList" name="RFC" sourceRef="RR_GetList" targetRef="Participant_GetList">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_GetList</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_Ekpo" name="RFC" sourceRef="RR_Ekpo" targetRef="Participant_Ekpo">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_Ekpo</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_PlanTexts" name="RFC" sourceRef="RR_PlanTexts" targetRef="Participant_PlanTexts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_PlanTexts</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_Vekp" name="RFC" sourceRef="RR_Vekp" targetRef="Participant_Vekp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_Vekp</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_Vttk" name="RFC" sourceRef="RR_Vttk" targetRef="Participant_Vttk">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_Vttk</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_Lfa1" name="RFC" sourceRef="RR_Lfa1" targetRef="Participant_Lfa1">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_Lfa1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_Vepo" name="RFC" sourceRef="RR_Vepo" targetRef="Participant_Vepo">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_Vepo</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_T001w" name="RFC" sourceRef="RR_T001w" targetRef="Participant_T001w">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_T001w</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+        <bpmn2:messageFlow id="MessageFlow_Adrc" name="RFC" sourceRef="RR_Adrc" targetRef="Participant_Adrc">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>ComponentType</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Description</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentNS</key>
+                    <value>sap</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>destination</key>
+                    <value>{{eccRfcDestination}}</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.3</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>Name</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVName</key>
+                    <value>external</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>system</key>
+                    <value>SAP_Adrc</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>transactioncommit</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>newConnection</key>
+                    <value>0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>TransportProtocol</key>
+                    <value>RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocol</key>
+                    <value>Synchronous RFC</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>MessageProtocolVersion</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>ComponentSWCVId</key>
+                    <value>1.3.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>direction</key>
+                    <value>Receiver</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:messageFlow>
+    </bpmn2:collaboration>
+    <bpmn2:process id="Process_1" name="Integration Process">
+        <bpmn2:extensionElements>
+            <ifl:property>
+                <key>transactionTimeout</key>
+                <value>30</value>
+            </ifl:property>
+            <ifl:property>
+                <key>componentVersion</key>
+                <value>1.2</value>
+            </ifl:property>
+            <ifl:property>
+                <key>cmdVariantUri</key>
+                <value>ctype::FlowElementVariant/cname::IntegrationProcess/version::1.2.1</value>
+            </ifl:property>
+            <ifl:property>
+                <key>transactionalHandling</key>
+                <value>Not Required</value>
+            </ifl:property>
+        </bpmn2:extensionElements>
+        <bpmn2:subProcess id="SubProcess_Exc" name="Exception Subprocess">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ErrorEventSubProcessTemplate</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ErrorEventSubProcessTemplate/version::1.1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:callActivity id="ErrLog" name="Log Exception">
+                <bpmn2:extensionElements>
+                    <ifl:property>
+                        <key>scriptFunction</key>
+                        <value>processData</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>scriptBundleId</key>
+                        <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>componentVersion</key>
+                        <value>1.1</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>activityType</key>
+                        <value>Script</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>cmdVariantUri</key>
+                        <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>subActivityType</key>
+                        <value>GroovyScript</value>
+                    </ifl:property>
+                    <ifl:property>
+                        <key>script</key>
+                        <value>logException.groovy</value>
+                    </ifl:property>
+                </bpmn2:extensionElements>
+                <bpmn2:incoming>ESeq_1</bpmn2:incoming>
+                <bpmn2:outgoing>ESeq_2</bpmn2:outgoing>
+            </bpmn2:callActivity>
+            <bpmn2:endEvent id="ErrEnd_1" name="Error End">
+                <bpmn2:incoming>ESeq_2</bpmn2:incoming>
+                <bpmn2:errorEventDefinition>
+                    <bpmn2:extensionElements>
+                        <ifl:property>
+                            <key>cmdVariantUri</key>
+                            <value>ctype::FlowstepVariant/cname::ErrorEndEvent</value>
+                        </ifl:property>
+                        <ifl:property>
+                            <key>activityType</key>
+                            <value>EndErrorEvent</value>
+                        </ifl:property>
+                    </bpmn2:extensionElements>
+                </bpmn2:errorEventDefinition>
+            </bpmn2:endEvent>
+            <bpmn2:startEvent id="ErrStart_1" name="Error Start">
+                <bpmn2:outgoing>ESeq_1</bpmn2:outgoing>
+                <bpmn2:errorEventDefinition>
+                    <bpmn2:extensionElements>
+                        <ifl:property>
+                            <key>cmdVariantUri</key>
+                            <value>ctype::FlowstepVariant/cname::ErrorStartEvent</value>
+                        </ifl:property>
+                        <ifl:property>
+                            <key>activityType</key>
+                            <value>StartErrorEvent</value>
+                        </ifl:property>
+                    </bpmn2:extensionElements>
+                </bpmn2:errorEventDefinition>
+            </bpmn2:startEvent>
+            <bpmn2:sequenceFlow id="ESeq_2" sourceRef="ErrLog" targetRef="ErrEnd_1"/>
+            <bpmn2:sequenceFlow id="ESeq_1" sourceRef="ErrStart_1" targetRef="ErrLog"/>
+        </bpmn2:subProcess>
+        <bpmn2:startEvent id="StartEvent_1" name="Start">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::MessageStartEvent/version::1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:outgoing>SF_StartEvent_1_CM_SetParams</bpmn2:outgoing>
+            <bpmn2:messageEventDefinition/>
+        </bpmn2:startEvent>
+        <bpmn2:callActivity id="CM_SetParams" name="Set Initial Parameters">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{receivingPlant}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;receivingPlant&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{textIdAction}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;textIdAction&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{textIdShipmentId}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;textIdShipmentId&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{textIdPlanAction}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;textIdPlanAction&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{textIdPlanId}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;textIdPlanId&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{shipModeMap}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;shipModeMap&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{scacMap}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;scacMap&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{defaultDimUnit}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;defaultDimUnit&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{facilityCountry}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;facilityCountry&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{marketplaceId}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;marketplaceId&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;{{defaultRegion}}&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;defaultRegion&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;true&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;enableLogging&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.1</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_StartEvent_1_CM_SetParams</bpmn2:incoming>
+            <bpmn2:outgoing>SF_CM_SetParams_SC_Input</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_Input" name="Parse Input">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>00_ParseInput.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_CM_SetParams_SC_Input</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_Input_SC_BTexts</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_BTexts" name="Build Delivery Texts Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildDeliveryTexts</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_Input_SC_BTexts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BTexts_RR_Texts</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_Texts" name="Read Delivery Texts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BTexts_RR_Texts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_Texts_SC_PTexts</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PTexts" name="Parse Delivery Texts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>02_ParseDeliveryTexts.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_Texts_SC_PTexts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PTexts_GW_Texts</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GW_Texts_Skip" id="GW_Texts" name="Delivery Texts OK?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PTexts_GW_Texts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GW_Texts_SC_BGetList</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GW_Texts_Skip</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="SC_BGetList" name="Build Delivery Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildDeliveryGetList</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GW_Texts_SC_BGetList</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BGetList_RR_GetList</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_GetList" name="Read Delivery">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BGetList_RR_GetList</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_GetList_SC_PGetList</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PGetList" name="Parse Delivery">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>03_ParseDelivery.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_GetList_SC_PGetList</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PGetList_SC_BEkpo</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_BEkpo" name="Build Receiving Plant Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildEkpo</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PGetList_SC_BEkpo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BEkpo_RR_Ekpo</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_Ekpo" name="Read Receiving Plant">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BEkpo_RR_Ekpo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_Ekpo_SC_PEkpo</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PEkpo" name="Parse Receiving Plant">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>04_ParseReceivingPlant.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_Ekpo_SC_PEkpo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PEkpo_GW_Ekpo</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GW_Ekpo_Skip" id="GW_Ekpo" name="Receiving Plant OK?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PEkpo_GW_Ekpo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GW_Ekpo_SC_BPlanTexts</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GW_Ekpo_Skip</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="SC_BPlanTexts" name="Build Plan Texts Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildPlanTexts</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GW_Ekpo_SC_BPlanTexts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BPlanTexts_RR_PlanTexts</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_PlanTexts" name="Read Plan Texts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BPlanTexts_RR_PlanTexts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_PlanTexts_SC_PPlanTexts</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PPlanTexts" name="Parse Plan Texts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>05_ParsePlanTexts.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_PlanTexts_SC_PPlanTexts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PPlanTexts_GW_PlanTexts</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GW_PlanTexts_Skip" id="GW_PlanTexts" name="Plan Texts OK?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PPlanTexts_GW_PlanTexts</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GW_PlanTexts_SC_BVekp</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GW_PlanTexts_Skip</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="SC_BVekp" name="Build Handling Units Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildVekp</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GW_PlanTexts_SC_BVekp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BVekp_RR_Vekp</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_Vekp" name="Read Handling Units">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BVekp_RR_Vekp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_Vekp_SC_PVekp</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PVekp" name="Parse Handling Units">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>06_ParseVekp.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_Vekp_SC_PVekp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PVekp_GW_Vekp</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GW_Vekp_Skip" id="GW_Vekp" name="Handling Units OK?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PVekp_GW_Vekp</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GW_Vekp_SC_BVttk</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GW_Vekp_Skip</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="SC_BVttk" name="Build Shipment Document Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildVttk</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GW_Vekp_SC_BVttk</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BVttk_RR_Vttk</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_Vttk" name="Read Shipment Document">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BVttk_RR_Vttk</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_Vttk_SC_PVttk</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PVttk" name="Parse Shipment Document">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>07_ParseVttk.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_Vttk_SC_PVttk</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PVttk_SC_BLfa1</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_BLfa1" name="Build Carrier SCAC Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildLfa1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PVttk_SC_BLfa1</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BLfa1_RR_Lfa1</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_Lfa1" name="Read Carrier SCAC">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BLfa1_RR_Lfa1</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_Lfa1_SC_PLfa1</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PLfa1" name="Parse Carrier SCAC">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>08_ParseLfa1.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_Lfa1_SC_PLfa1</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PLfa1_SC_BVepo</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_BVepo" name="Build HU Contents Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildVepo</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PLfa1_SC_BVepo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BVepo_RR_Vepo</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_Vepo" name="Read HU Contents">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BVepo_RR_Vepo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_Vepo_SC_PVepo</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PVepo" name="Parse HU Contents">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>09_ParseVepo.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_Vepo_SC_PVepo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PVepo_GW_Vepo</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:exclusiveGateway default="SF_GW_Vepo_Skip" id="GW_Vepo" name="HU Contents OK?">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExclusiveGateway</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExclusiveGateway/version::1.2.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>throwException</key>
+                    <value>false</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PVepo_GW_Vepo</bpmn2:incoming>
+            <bpmn2:outgoing>SF_GW_Vepo_SC_BT001w</bpmn2:outgoing>
+            <bpmn2:outgoing>SF_GW_Vepo_Skip</bpmn2:outgoing>
+        </bpmn2:exclusiveGateway>
+        <bpmn2:callActivity id="SC_BT001w" name="Build Plant Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildT001w</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_GW_Vepo_SC_BT001w</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BT001w_RR_T001w</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_T001w" name="Read Plant">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BT001w_RR_T001w</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_T001w_SC_PT001w</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PT001w" name="Parse Plant">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>10_ParseT001wPlant.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_T001w_SC_PT001w</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PT001w_SC_BAdrc</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_BAdrc" name="Build Plant Address Request">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>buildAdrc</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>01_RfcRequestBuilders.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PT001w_SC_BAdrc</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_BAdrc_RR_Adrc</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:serviceTask id="RR_Adrc" name="Read Plant Address">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>ExternalCall</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::ExternalCall/version::1.0.4</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_BAdrc_RR_Adrc</bpmn2:incoming>
+            <bpmn2:outgoing>SF_RR_Adrc_SC_PAdrc</bpmn2:outgoing>
+        </bpmn2:serviceTask>
+        <bpmn2:callActivity id="SC_PAdrc" name="Parse Plant Address">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>11_ParseAdrcAddress.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_RR_Adrc_SC_PAdrc</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_PAdrc_SC_Idoc</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_Idoc" name="Build IDoc XML">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>12_BuildIdocXml.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_PAdrc_SC_Idoc</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_Idoc_CM_Title</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="CM_Title" name="Set Title">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>bodyType</key>
+                    <value>constant</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>propertyTable</key>
+                    <value>&lt;row&gt;&lt;cell id='Action'&gt;Create&lt;/cell&gt;&lt;cell id='Type'&gt;constant&lt;/cell&gt;&lt;cell id='Value'&gt;DeliveryIDoc&lt;/cell&gt;&lt;cell id='Default'&gt;&lt;/cell&gt;&lt;cell id='Name'&gt;title&lt;/cell&gt;&lt;cell id='Datatype'&gt;&lt;/cell&gt;&lt;/row&gt;</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>headerTable</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>wrapContent</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.6</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Enricher</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::Enricher/version::1.6.6</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_Idoc_CM_Title</bpmn2:incoming>
+            <bpmn2:outgoing>SF_CM_Title_SC_Log</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_Log" name="Log DeliveryIDoc">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value>Reusable_Groovy_Scripts_for_Amazon_accelerators_Inbound</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>logMessage.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_CM_Title_SC_Log</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_Log_SC_Resp</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:callActivity id="SC_Resp" name="Build Response">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>scriptFunction</key>
+                    <value>processData</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>scriptBundleId</key>
+                    <value/>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>activityType</key>
+                    <value>Script</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GroovyScript/version::1.1.2</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>subActivityType</key>
+                    <value>GroovyScript</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>script</key>
+                    <value>13_BuildResponse.groovy</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_Log_SC_Resp</bpmn2:incoming>
+            <bpmn2:incoming>SF_GW_Texts_Skip</bpmn2:incoming>
+            <bpmn2:incoming>SF_GW_Ekpo_Skip</bpmn2:incoming>
+            <bpmn2:incoming>SF_GW_PlanTexts_Skip</bpmn2:incoming>
+            <bpmn2:incoming>SF_GW_Vekp_Skip</bpmn2:incoming>
+            <bpmn2:incoming>SF_GW_Vepo_Skip</bpmn2:incoming>
+            <bpmn2:outgoing>SF_SC_Resp_EndEvent_1</bpmn2:outgoing>
+        </bpmn2:callActivity>
+        <bpmn2:endEvent id="EndEvent_1" name="End">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.1</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::MessageEndEvent/version::1.1.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:incoming>SF_SC_Resp_EndEvent_1</bpmn2:incoming>
+            <bpmn2:messageEventDefinition/>
+        </bpmn2:endEvent>
+        <bpmn2:sequenceFlow id="SF_StartEvent_1_CM_SetParams" sourceRef="StartEvent_1" targetRef="CM_SetParams"/>
+        <bpmn2:sequenceFlow id="SF_CM_SetParams_SC_Input" sourceRef="CM_SetParams" targetRef="SC_Input"/>
+        <bpmn2:sequenceFlow id="SF_SC_Input_SC_BTexts" sourceRef="SC_Input" targetRef="SC_BTexts"/>
+        <bpmn2:sequenceFlow id="SF_SC_BTexts_RR_Texts" sourceRef="SC_BTexts" targetRef="RR_Texts"/>
+        <bpmn2:sequenceFlow id="SF_RR_Texts_SC_PTexts" sourceRef="RR_Texts" targetRef="SC_PTexts"/>
+        <bpmn2:sequenceFlow id="SF_SC_PTexts_GW_Texts" sourceRef="SC_PTexts" targetRef="GW_Texts"/>
+        <bpmn2:sequenceFlow id="SF_GW_Texts_SC_BGetList" name="Continue" sourceRef="GW_Texts" targetRef="SC_BGetList">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GW_Texts_SC_BGetList" xsi:type="bpmn2:tFormalExpression">${property.qualifies} = 'true'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_SC_BGetList_RR_GetList" sourceRef="SC_BGetList" targetRef="RR_GetList"/>
+        <bpmn2:sequenceFlow id="SF_RR_GetList_SC_PGetList" sourceRef="RR_GetList" targetRef="SC_PGetList"/>
+        <bpmn2:sequenceFlow id="SF_SC_PGetList_SC_BEkpo" sourceRef="SC_PGetList" targetRef="SC_BEkpo"/>
+        <bpmn2:sequenceFlow id="SF_SC_BEkpo_RR_Ekpo" sourceRef="SC_BEkpo" targetRef="RR_Ekpo"/>
+        <bpmn2:sequenceFlow id="SF_RR_Ekpo_SC_PEkpo" sourceRef="RR_Ekpo" targetRef="SC_PEkpo"/>
+        <bpmn2:sequenceFlow id="SF_SC_PEkpo_GW_Ekpo" sourceRef="SC_PEkpo" targetRef="GW_Ekpo"/>
+        <bpmn2:sequenceFlow id="SF_GW_Ekpo_SC_BPlanTexts" name="Continue" sourceRef="GW_Ekpo" targetRef="SC_BPlanTexts">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GW_Ekpo_SC_BPlanTexts" xsi:type="bpmn2:tFormalExpression">${property.qualifies} = 'true'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_SC_BPlanTexts_RR_PlanTexts" sourceRef="SC_BPlanTexts" targetRef="RR_PlanTexts"/>
+        <bpmn2:sequenceFlow id="SF_RR_PlanTexts_SC_PPlanTexts" sourceRef="RR_PlanTexts" targetRef="SC_PPlanTexts"/>
+        <bpmn2:sequenceFlow id="SF_SC_PPlanTexts_GW_PlanTexts" sourceRef="SC_PPlanTexts" targetRef="GW_PlanTexts"/>
+        <bpmn2:sequenceFlow id="SF_GW_PlanTexts_SC_BVekp" name="Continue" sourceRef="GW_PlanTexts" targetRef="SC_BVekp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GW_PlanTexts_SC_BVekp" xsi:type="bpmn2:tFormalExpression">${property.qualifies} = 'true'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_SC_BVekp_RR_Vekp" sourceRef="SC_BVekp" targetRef="RR_Vekp"/>
+        <bpmn2:sequenceFlow id="SF_RR_Vekp_SC_PVekp" sourceRef="RR_Vekp" targetRef="SC_PVekp"/>
+        <bpmn2:sequenceFlow id="SF_SC_PVekp_GW_Vekp" sourceRef="SC_PVekp" targetRef="GW_Vekp"/>
+        <bpmn2:sequenceFlow id="SF_GW_Vekp_SC_BVttk" name="Continue" sourceRef="GW_Vekp" targetRef="SC_BVttk">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GW_Vekp_SC_BVttk" xsi:type="bpmn2:tFormalExpression">${property.qualifies} = 'true'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_SC_BVttk_RR_Vttk" sourceRef="SC_BVttk" targetRef="RR_Vttk"/>
+        <bpmn2:sequenceFlow id="SF_RR_Vttk_SC_PVttk" sourceRef="RR_Vttk" targetRef="SC_PVttk"/>
+        <bpmn2:sequenceFlow id="SF_SC_PVttk_SC_BLfa1" sourceRef="SC_PVttk" targetRef="SC_BLfa1"/>
+        <bpmn2:sequenceFlow id="SF_SC_BLfa1_RR_Lfa1" sourceRef="SC_BLfa1" targetRef="RR_Lfa1"/>
+        <bpmn2:sequenceFlow id="SF_RR_Lfa1_SC_PLfa1" sourceRef="RR_Lfa1" targetRef="SC_PLfa1"/>
+        <bpmn2:sequenceFlow id="SF_SC_PLfa1_SC_BVepo" sourceRef="SC_PLfa1" targetRef="SC_BVepo"/>
+        <bpmn2:sequenceFlow id="SF_SC_BVepo_RR_Vepo" sourceRef="SC_BVepo" targetRef="RR_Vepo"/>
+        <bpmn2:sequenceFlow id="SF_RR_Vepo_SC_PVepo" sourceRef="RR_Vepo" targetRef="SC_PVepo"/>
+        <bpmn2:sequenceFlow id="SF_SC_PVepo_GW_Vepo" sourceRef="SC_PVepo" targetRef="GW_Vepo"/>
+        <bpmn2:sequenceFlow id="SF_GW_Vepo_SC_BT001w" name="Continue" sourceRef="GW_Vepo" targetRef="SC_BT001w">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>NonXML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+            <bpmn2:conditionExpression id="FormalExpression_SF_GW_Vepo_SC_BT001w" xsi:type="bpmn2:tFormalExpression">${property.qualifies} = 'true'</bpmn2:conditionExpression>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_SC_BT001w_RR_T001w" sourceRef="SC_BT001w" targetRef="RR_T001w"/>
+        <bpmn2:sequenceFlow id="SF_RR_T001w_SC_PT001w" sourceRef="RR_T001w" targetRef="SC_PT001w"/>
+        <bpmn2:sequenceFlow id="SF_SC_PT001w_SC_BAdrc" sourceRef="SC_PT001w" targetRef="SC_BAdrc"/>
+        <bpmn2:sequenceFlow id="SF_SC_BAdrc_RR_Adrc" sourceRef="SC_BAdrc" targetRef="RR_Adrc"/>
+        <bpmn2:sequenceFlow id="SF_RR_Adrc_SC_PAdrc" sourceRef="RR_Adrc" targetRef="SC_PAdrc"/>
+        <bpmn2:sequenceFlow id="SF_SC_PAdrc_SC_Idoc" sourceRef="SC_PAdrc" targetRef="SC_Idoc"/>
+        <bpmn2:sequenceFlow id="SF_SC_Idoc_CM_Title" sourceRef="SC_Idoc" targetRef="CM_Title"/>
+        <bpmn2:sequenceFlow id="SF_CM_Title_SC_Log" sourceRef="CM_Title" targetRef="SC_Log"/>
+        <bpmn2:sequenceFlow id="SF_SC_Log_SC_Resp" sourceRef="SC_Log" targetRef="SC_Resp"/>
+        <bpmn2:sequenceFlow id="SF_SC_Resp_EndEvent_1" sourceRef="SC_Resp" targetRef="EndEvent_1"/>
+        <bpmn2:sequenceFlow id="SF_GW_Texts_Skip" name="Not Qualified" sourceRef="GW_Texts" targetRef="SC_Resp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GW_Ekpo_Skip" name="Not Qualified" sourceRef="GW_Ekpo" targetRef="SC_Resp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GW_PlanTexts_Skip" name="Not Qualified" sourceRef="GW_PlanTexts" targetRef="SC_Resp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GW_Vekp_Skip" name="Not Qualified" sourceRef="GW_Vekp" targetRef="SC_Resp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+        <bpmn2:sequenceFlow id="SF_GW_Vepo_Skip" name="Not Qualified" sourceRef="GW_Vepo" targetRef="SC_Resp">
+            <bpmn2:extensionElements>
+                <ifl:property>
+                    <key>expressionType</key>
+                    <value>XML</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>componentVersion</key>
+                    <value>1.0</value>
+                </ifl:property>
+                <ifl:property>
+                    <key>cmdVariantUri</key>
+                    <value>ctype::FlowstepVariant/cname::GatewayRoute/version::1.0.0</value>
+                </ifl:property>
+            </bpmn2:extensionElements>
+        </bpmn2:sequenceFlow>
+    </bpmn2:process>
+    <bpmndi:BPMNDiagram id="BPMNDiagram_1" name="Default Collaboration Diagram">
+        <bpmndi:BPMNPlane bpmnElement="Collaboration_1" id="BPMNPlane_1">
+            <bpmndi:BPMNShape bpmnElement="StartEvent_1" id="BPMNShape_StartEvent_1">
+                <dc:Bounds height="32.0" width="32.0" x="60.0" y="214.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_SetParams" id="BPMNShape_CM_SetParams">
+                <dc:Bounds height="60.0" width="100.0" x="190.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_Input" id="BPMNShape_SC_Input">
+                <dc:Bounds height="60.0" width="100.0" x="320.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BTexts" id="BPMNShape_SC_BTexts">
+                <dc:Bounds height="60.0" width="100.0" x="450.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_Texts" id="BPMNShape_RR_Texts">
+                <dc:Bounds height="60.0" width="100.0" x="580.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Texts" id="BPMNShape_Participant_Texts">
+                <dc:Bounds height="140.0" width="100.0" x="580.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PTexts" id="BPMNShape_SC_PTexts">
+                <dc:Bounds height="60.0" width="100.0" x="710.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Texts" id="BPMNShape_GW_Texts">
+                <dc:Bounds height="40.0" width="40.0" x="840.0" y="210.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BGetList" id="BPMNShape_SC_BGetList">
+                <dc:Bounds height="60.0" width="100.0" x="970.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_GetList" id="BPMNShape_RR_GetList">
+                <dc:Bounds height="60.0" width="100.0" x="1100.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_GetList" id="BPMNShape_Participant_GetList">
+                <dc:Bounds height="140.0" width="100.0" x="1100.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PGetList" id="BPMNShape_SC_PGetList">
+                <dc:Bounds height="60.0" width="100.0" x="1230.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BEkpo" id="BPMNShape_SC_BEkpo">
+                <dc:Bounds height="60.0" width="100.0" x="1360.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_Ekpo" id="BPMNShape_RR_Ekpo">
+                <dc:Bounds height="60.0" width="100.0" x="1490.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Ekpo" id="BPMNShape_Participant_Ekpo">
+                <dc:Bounds height="140.0" width="100.0" x="1490.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PEkpo" id="BPMNShape_SC_PEkpo">
+                <dc:Bounds height="60.0" width="100.0" x="1620.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Ekpo" id="BPMNShape_GW_Ekpo">
+                <dc:Bounds height="40.0" width="40.0" x="1750.0" y="210.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BPlanTexts" id="BPMNShape_SC_BPlanTexts">
+                <dc:Bounds height="60.0" width="100.0" x="1880.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_PlanTexts" id="BPMNShape_RR_PlanTexts">
+                <dc:Bounds height="60.0" width="100.0" x="2010.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_PlanTexts" id="BPMNShape_Participant_PlanTexts">
+                <dc:Bounds height="140.0" width="100.0" x="2010.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PPlanTexts" id="BPMNShape_SC_PPlanTexts">
+                <dc:Bounds height="60.0" width="100.0" x="2140.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_PlanTexts" id="BPMNShape_GW_PlanTexts">
+                <dc:Bounds height="40.0" width="40.0" x="2270.0" y="210.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BVekp" id="BPMNShape_SC_BVekp">
+                <dc:Bounds height="60.0" width="100.0" x="2400.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_Vekp" id="BPMNShape_RR_Vekp">
+                <dc:Bounds height="60.0" width="100.0" x="2530.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Vekp" id="BPMNShape_Participant_Vekp">
+                <dc:Bounds height="140.0" width="100.0" x="2530.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PVekp" id="BPMNShape_SC_PVekp">
+                <dc:Bounds height="60.0" width="100.0" x="2660.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Vekp" id="BPMNShape_GW_Vekp">
+                <dc:Bounds height="40.0" width="40.0" x="2790.0" y="210.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BVttk" id="BPMNShape_SC_BVttk">
+                <dc:Bounds height="60.0" width="100.0" x="2920.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_Vttk" id="BPMNShape_RR_Vttk">
+                <dc:Bounds height="60.0" width="100.0" x="3050.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Vttk" id="BPMNShape_Participant_Vttk">
+                <dc:Bounds height="140.0" width="100.0" x="3050.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PVttk" id="BPMNShape_SC_PVttk">
+                <dc:Bounds height="60.0" width="100.0" x="3180.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BLfa1" id="BPMNShape_SC_BLfa1">
+                <dc:Bounds height="60.0" width="100.0" x="3310.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_Lfa1" id="BPMNShape_RR_Lfa1">
+                <dc:Bounds height="60.0" width="100.0" x="3440.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Lfa1" id="BPMNShape_Participant_Lfa1">
+                <dc:Bounds height="140.0" width="100.0" x="3440.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PLfa1" id="BPMNShape_SC_PLfa1">
+                <dc:Bounds height="60.0" width="100.0" x="3570.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BVepo" id="BPMNShape_SC_BVepo">
+                <dc:Bounds height="60.0" width="100.0" x="3700.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_Vepo" id="BPMNShape_RR_Vepo">
+                <dc:Bounds height="60.0" width="100.0" x="3830.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Vepo" id="BPMNShape_Participant_Vepo">
+                <dc:Bounds height="140.0" width="100.0" x="3830.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PVepo" id="BPMNShape_SC_PVepo">
+                <dc:Bounds height="60.0" width="100.0" x="3960.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="GW_Vepo" id="BPMNShape_GW_Vepo">
+                <dc:Bounds height="40.0" width="40.0" x="4090.0" y="210.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BT001w" id="BPMNShape_SC_BT001w">
+                <dc:Bounds height="60.0" width="100.0" x="4220.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_T001w" id="BPMNShape_RR_T001w">
+                <dc:Bounds height="60.0" width="100.0" x="4350.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_T001w" id="BPMNShape_Participant_T001w">
+                <dc:Bounds height="140.0" width="100.0" x="4350.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PT001w" id="BPMNShape_SC_PT001w">
+                <dc:Bounds height="60.0" width="100.0" x="4480.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_BAdrc" id="BPMNShape_SC_BAdrc">
+                <dc:Bounds height="60.0" width="100.0" x="4610.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="RR_Adrc" id="BPMNShape_RR_Adrc">
+                <dc:Bounds height="60.0" width="100.0" x="4740.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Adrc" id="BPMNShape_Participant_Adrc">
+                <dc:Bounds height="140.0" width="100.0" x="4740.0" y="10.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_PAdrc" id="BPMNShape_SC_PAdrc">
+                <dc:Bounds height="60.0" width="100.0" x="4870.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_Idoc" id="BPMNShape_SC_Idoc">
+                <dc:Bounds height="60.0" width="100.0" x="5000.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="CM_Title" id="BPMNShape_CM_Title">
+                <dc:Bounds height="60.0" width="100.0" x="5130.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_Log" id="BPMNShape_SC_Log">
+                <dc:Bounds height="60.0" width="100.0" x="5260.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SC_Resp" id="BPMNShape_SC_Resp">
+                <dc:Bounds height="60.0" width="100.0" x="5390.0" y="200.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="EndEvent_1" id="BPMNShape_EndEvent_1">
+                <dc:Bounds height="32.0" width="32.0" x="5520.0" y="214.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_Process_1" id="BPMNShape_Participant_Process_1">
+                <dc:Bounds height="440.0" width="5690.0" x="20.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="Participant_15" id="BPMNShape_Participant_15">
+                <dc:Bounds height="140.0" width="100.0" x="-120.0" y="160.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="SubProcess_Exc" id="BPMNShape_SubProcess_Exc">
+                <dc:Bounds height="120.0" width="360.0" x="120.0" y="440.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="ErrStart_1" id="BPMNShape_ErrStart_1">
+                <dc:Bounds height="32.0" width="32.0" x="140.0" y="480.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="ErrLog" id="BPMNShape_ErrLog">
+                <dc:Bounds height="60.0" width="100.0" x="240.0" y="466.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNShape bpmnElement="ErrEnd_1" id="BPMNShape_ErrEnd_1">
+                <dc:Bounds height="32.0" width="32.0" x="400.0" y="480.0"/>
+            </bpmndi:BPMNShape>
+            <bpmndi:BPMNEdge bpmnElement="SF_StartEvent_1_CM_SetParams" id="BPMNEdge_SF_StartEvent_1_CM_SetParams" sourceElement="BPMNShape_StartEvent_1" targetElement="BPMNShape_CM_SetParams">
+                <di:waypoint x="92.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="190.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_CM_SetParams_SC_Input" id="BPMNEdge_SF_CM_SetParams_SC_Input" sourceElement="BPMNShape_CM_SetParams" targetElement="BPMNShape_SC_Input">
+                <di:waypoint x="290.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="320.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_Input_SC_BTexts" id="BPMNEdge_SF_SC_Input_SC_BTexts" sourceElement="BPMNShape_SC_Input" targetElement="BPMNShape_SC_BTexts">
+                <di:waypoint x="420.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="450.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BTexts_RR_Texts" id="BPMNEdge_SF_SC_BTexts_RR_Texts" sourceElement="BPMNShape_SC_BTexts" targetElement="BPMNShape_RR_Texts">
+                <di:waypoint x="550.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="580.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_Texts_SC_PTexts" id="BPMNEdge_SF_RR_Texts_SC_PTexts" sourceElement="BPMNShape_RR_Texts" targetElement="BPMNShape_SC_PTexts">
+                <di:waypoint x="680.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="710.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PTexts_GW_Texts" id="BPMNEdge_SF_SC_PTexts_GW_Texts" sourceElement="BPMNShape_SC_PTexts" targetElement="BPMNShape_GW_Texts">
+                <di:waypoint x="810.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="840.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Texts_SC_BGetList" id="BPMNEdge_SF_GW_Texts_SC_BGetList" sourceElement="BPMNShape_GW_Texts" targetElement="BPMNShape_SC_BGetList">
+                <di:waypoint x="880.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="970.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BGetList_RR_GetList" id="BPMNEdge_SF_SC_BGetList_RR_GetList" sourceElement="BPMNShape_SC_BGetList" targetElement="BPMNShape_RR_GetList">
+                <di:waypoint x="1070.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="1100.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_GetList_SC_PGetList" id="BPMNEdge_SF_RR_GetList_SC_PGetList" sourceElement="BPMNShape_RR_GetList" targetElement="BPMNShape_SC_PGetList">
+                <di:waypoint x="1200.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="1230.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PGetList_SC_BEkpo" id="BPMNEdge_SF_SC_PGetList_SC_BEkpo" sourceElement="BPMNShape_SC_PGetList" targetElement="BPMNShape_SC_BEkpo">
+                <di:waypoint x="1330.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="1360.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BEkpo_RR_Ekpo" id="BPMNEdge_SF_SC_BEkpo_RR_Ekpo" sourceElement="BPMNShape_SC_BEkpo" targetElement="BPMNShape_RR_Ekpo">
+                <di:waypoint x="1460.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="1490.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_Ekpo_SC_PEkpo" id="BPMNEdge_SF_RR_Ekpo_SC_PEkpo" sourceElement="BPMNShape_RR_Ekpo" targetElement="BPMNShape_SC_PEkpo">
+                <di:waypoint x="1590.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="1620.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PEkpo_GW_Ekpo" id="BPMNEdge_SF_SC_PEkpo_GW_Ekpo" sourceElement="BPMNShape_SC_PEkpo" targetElement="BPMNShape_GW_Ekpo">
+                <di:waypoint x="1720.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="1750.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Ekpo_SC_BPlanTexts" id="BPMNEdge_SF_GW_Ekpo_SC_BPlanTexts" sourceElement="BPMNShape_GW_Ekpo" targetElement="BPMNShape_SC_BPlanTexts">
+                <di:waypoint x="1790.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="1880.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BPlanTexts_RR_PlanTexts" id="BPMNEdge_SF_SC_BPlanTexts_RR_PlanTexts" sourceElement="BPMNShape_SC_BPlanTexts" targetElement="BPMNShape_RR_PlanTexts">
+                <di:waypoint x="1980.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2010.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_PlanTexts_SC_PPlanTexts" id="BPMNEdge_SF_RR_PlanTexts_SC_PPlanTexts" sourceElement="BPMNShape_RR_PlanTexts" targetElement="BPMNShape_SC_PPlanTexts">
+                <di:waypoint x="2110.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2140.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PPlanTexts_GW_PlanTexts" id="BPMNEdge_SF_SC_PPlanTexts_GW_PlanTexts" sourceElement="BPMNShape_SC_PPlanTexts" targetElement="BPMNShape_GW_PlanTexts">
+                <di:waypoint x="2240.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2270.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_PlanTexts_SC_BVekp" id="BPMNEdge_SF_GW_PlanTexts_SC_BVekp" sourceElement="BPMNShape_GW_PlanTexts" targetElement="BPMNShape_SC_BVekp">
+                <di:waypoint x="2310.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2400.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BVekp_RR_Vekp" id="BPMNEdge_SF_SC_BVekp_RR_Vekp" sourceElement="BPMNShape_SC_BVekp" targetElement="BPMNShape_RR_Vekp">
+                <di:waypoint x="2500.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2530.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_Vekp_SC_PVekp" id="BPMNEdge_SF_RR_Vekp_SC_PVekp" sourceElement="BPMNShape_RR_Vekp" targetElement="BPMNShape_SC_PVekp">
+                <di:waypoint x="2630.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2660.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PVekp_GW_Vekp" id="BPMNEdge_SF_SC_PVekp_GW_Vekp" sourceElement="BPMNShape_SC_PVekp" targetElement="BPMNShape_GW_Vekp">
+                <di:waypoint x="2760.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2790.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Vekp_SC_BVttk" id="BPMNEdge_SF_GW_Vekp_SC_BVttk" sourceElement="BPMNShape_GW_Vekp" targetElement="BPMNShape_SC_BVttk">
+                <di:waypoint x="2830.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="2920.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BVttk_RR_Vttk" id="BPMNEdge_SF_SC_BVttk_RR_Vttk" sourceElement="BPMNShape_SC_BVttk" targetElement="BPMNShape_RR_Vttk">
+                <di:waypoint x="3020.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3050.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_Vttk_SC_PVttk" id="BPMNEdge_SF_RR_Vttk_SC_PVttk" sourceElement="BPMNShape_RR_Vttk" targetElement="BPMNShape_SC_PVttk">
+                <di:waypoint x="3150.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3180.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PVttk_SC_BLfa1" id="BPMNEdge_SF_SC_PVttk_SC_BLfa1" sourceElement="BPMNShape_SC_PVttk" targetElement="BPMNShape_SC_BLfa1">
+                <di:waypoint x="3280.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3310.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BLfa1_RR_Lfa1" id="BPMNEdge_SF_SC_BLfa1_RR_Lfa1" sourceElement="BPMNShape_SC_BLfa1" targetElement="BPMNShape_RR_Lfa1">
+                <di:waypoint x="3410.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3440.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_Lfa1_SC_PLfa1" id="BPMNEdge_SF_RR_Lfa1_SC_PLfa1" sourceElement="BPMNShape_RR_Lfa1" targetElement="BPMNShape_SC_PLfa1">
+                <di:waypoint x="3540.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3570.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PLfa1_SC_BVepo" id="BPMNEdge_SF_SC_PLfa1_SC_BVepo" sourceElement="BPMNShape_SC_PLfa1" targetElement="BPMNShape_SC_BVepo">
+                <di:waypoint x="3670.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3700.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BVepo_RR_Vepo" id="BPMNEdge_SF_SC_BVepo_RR_Vepo" sourceElement="BPMNShape_SC_BVepo" targetElement="BPMNShape_RR_Vepo">
+                <di:waypoint x="3800.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3830.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_Vepo_SC_PVepo" id="BPMNEdge_SF_RR_Vepo_SC_PVepo" sourceElement="BPMNShape_RR_Vepo" targetElement="BPMNShape_SC_PVepo">
+                <di:waypoint x="3930.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="3960.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PVepo_GW_Vepo" id="BPMNEdge_SF_SC_PVepo_GW_Vepo" sourceElement="BPMNShape_SC_PVepo" targetElement="BPMNShape_GW_Vepo">
+                <di:waypoint x="4060.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="4090.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Vepo_SC_BT001w" id="BPMNEdge_SF_GW_Vepo_SC_BT001w" sourceElement="BPMNShape_GW_Vepo" targetElement="BPMNShape_SC_BT001w">
+                <di:waypoint x="4130.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="4220.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BT001w_RR_T001w" id="BPMNEdge_SF_SC_BT001w_RR_T001w" sourceElement="BPMNShape_SC_BT001w" targetElement="BPMNShape_RR_T001w">
+                <di:waypoint x="4320.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="4350.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_T001w_SC_PT001w" id="BPMNEdge_SF_RR_T001w_SC_PT001w" sourceElement="BPMNShape_RR_T001w" targetElement="BPMNShape_SC_PT001w">
+                <di:waypoint x="4450.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="4480.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PT001w_SC_BAdrc" id="BPMNEdge_SF_SC_PT001w_SC_BAdrc" sourceElement="BPMNShape_SC_PT001w" targetElement="BPMNShape_SC_BAdrc">
+                <di:waypoint x="4580.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="4610.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_BAdrc_RR_Adrc" id="BPMNEdge_SF_SC_BAdrc_RR_Adrc" sourceElement="BPMNShape_SC_BAdrc" targetElement="BPMNShape_RR_Adrc">
+                <di:waypoint x="4710.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="4740.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_RR_Adrc_SC_PAdrc" id="BPMNEdge_SF_RR_Adrc_SC_PAdrc" sourceElement="BPMNShape_RR_Adrc" targetElement="BPMNShape_SC_PAdrc">
+                <di:waypoint x="4840.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="4870.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_PAdrc_SC_Idoc" id="BPMNEdge_SF_SC_PAdrc_SC_Idoc" sourceElement="BPMNShape_SC_PAdrc" targetElement="BPMNShape_SC_Idoc">
+                <di:waypoint x="4970.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="5000.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_Idoc_CM_Title" id="BPMNEdge_SF_SC_Idoc_CM_Title" sourceElement="BPMNShape_SC_Idoc" targetElement="BPMNShape_CM_Title">
+                <di:waypoint x="5100.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="5130.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_CM_Title_SC_Log" id="BPMNEdge_SF_CM_Title_SC_Log" sourceElement="BPMNShape_CM_Title" targetElement="BPMNShape_SC_Log">
+                <di:waypoint x="5230.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="5260.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_Log_SC_Resp" id="BPMNEdge_SF_SC_Log_SC_Resp" sourceElement="BPMNShape_SC_Log" targetElement="BPMNShape_SC_Resp">
+                <di:waypoint x="5360.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="5390.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_SC_Resp_EndEvent_1" id="BPMNEdge_SF_SC_Resp_EndEvent_1" sourceElement="BPMNShape_SC_Resp" targetElement="BPMNShape_EndEvent_1">
+                <di:waypoint x="5490.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="5520.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Texts_Skip" id="BPMNEdge_SF_GW_Texts_Skip" sourceElement="BPMNShape_GW_Texts" targetElement="BPMNShape_SC_Resp">
+                <di:waypoint x="860.0" xsi:type="dc:Point" y="250.0"/>
+                <di:waypoint x="860.0" xsi:type="dc:Point" y="384.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="384.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="260.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Ekpo_Skip" id="BPMNEdge_SF_GW_Ekpo_Skip" sourceElement="BPMNShape_GW_Ekpo" targetElement="BPMNShape_SC_Resp">
+                <di:waypoint x="1770.0" xsi:type="dc:Point" y="250.0"/>
+                <di:waypoint x="1770.0" xsi:type="dc:Point" y="372.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="372.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="260.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_PlanTexts_Skip" id="BPMNEdge_SF_GW_PlanTexts_Skip" sourceElement="BPMNShape_GW_PlanTexts" targetElement="BPMNShape_SC_Resp">
+                <di:waypoint x="2290.0" xsi:type="dc:Point" y="250.0"/>
+                <di:waypoint x="2290.0" xsi:type="dc:Point" y="372.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="372.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="260.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Vekp_Skip" id="BPMNEdge_SF_GW_Vekp_Skip" sourceElement="BPMNShape_GW_Vekp" targetElement="BPMNShape_SC_Resp">
+                <di:waypoint x="2810.0" xsi:type="dc:Point" y="250.0"/>
+                <di:waypoint x="2810.0" xsi:type="dc:Point" y="372.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="372.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="260.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="SF_GW_Vepo_Skip" id="BPMNEdge_SF_GW_Vepo_Skip" sourceElement="BPMNShape_GW_Vepo" targetElement="BPMNShape_SC_Resp">
+                <di:waypoint x="4110.0" xsi:type="dc:Point" y="250.0"/>
+                <di:waypoint x="4110.0" xsi:type="dc:Point" y="396.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="396.0"/>
+                <di:waypoint x="5440.0" xsi:type="dc:Point" y="260.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Texts" id="BPMNEdge_MessageFlow_Texts" sourceElement="BPMNShape_RR_Texts" targetElement="BPMNShape_Participant_Texts">
+                <di:waypoint x="630.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="630.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_GetList" id="BPMNEdge_MessageFlow_GetList" sourceElement="BPMNShape_RR_GetList" targetElement="BPMNShape_Participant_GetList">
+                <di:waypoint x="1150.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="1150.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Ekpo" id="BPMNEdge_MessageFlow_Ekpo" sourceElement="BPMNShape_RR_Ekpo" targetElement="BPMNShape_Participant_Ekpo">
+                <di:waypoint x="1540.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="1540.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_PlanTexts" id="BPMNEdge_MessageFlow_PlanTexts" sourceElement="BPMNShape_RR_PlanTexts" targetElement="BPMNShape_Participant_PlanTexts">
+                <di:waypoint x="2060.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="2060.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Vekp" id="BPMNEdge_MessageFlow_Vekp" sourceElement="BPMNShape_RR_Vekp" targetElement="BPMNShape_Participant_Vekp">
+                <di:waypoint x="2580.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="2580.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Vttk" id="BPMNEdge_MessageFlow_Vttk" sourceElement="BPMNShape_RR_Vttk" targetElement="BPMNShape_Participant_Vttk">
+                <di:waypoint x="3100.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="3100.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Lfa1" id="BPMNEdge_MessageFlow_Lfa1" sourceElement="BPMNShape_RR_Lfa1" targetElement="BPMNShape_Participant_Lfa1">
+                <di:waypoint x="3490.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="3490.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Vepo" id="BPMNEdge_MessageFlow_Vepo" sourceElement="BPMNShape_RR_Vepo" targetElement="BPMNShape_Participant_Vepo">
+                <di:waypoint x="3880.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="3880.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_T001w" id="BPMNEdge_MessageFlow_T001w" sourceElement="BPMNShape_RR_T001w" targetElement="BPMNShape_Participant_T001w">
+                <di:waypoint x="4400.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="4400.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_Adrc" id="BPMNEdge_MessageFlow_Adrc" sourceElement="BPMNShape_RR_Adrc" targetElement="BPMNShape_Participant_Adrc">
+                <di:waypoint x="4790.0" xsi:type="dc:Point" y="200.0"/>
+                <di:waypoint x="4790.0" xsi:type="dc:Point" y="150.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="MessageFlow_16" id="BPMNEdge_MessageFlow_16" sourceElement="BPMNShape_Participant_15" targetElement="BPMNShape_StartEvent_1">
+                <di:waypoint x="-20.0" xsi:type="dc:Point" y="230.0"/>
+                <di:waypoint x="60.0" xsi:type="dc:Point" y="230.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="ESeq_1" id="BPMNEdge_ESeq_1" sourceElement="BPMNShape_ErrStart_1" targetElement="BPMNShape_ErrLog">
+                <di:waypoint x="172.0" xsi:type="dc:Point" y="496.0"/>
+                <di:waypoint x="240.0" xsi:type="dc:Point" y="496.0"/>
+            </bpmndi:BPMNEdge>
+            <bpmndi:BPMNEdge bpmnElement="ESeq_2" id="BPMNEdge_ESeq_2" sourceElement="BPMNShape_ErrLog" targetElement="BPMNShape_ErrEnd_1">
+                <di:waypoint x="340.0" xsi:type="dc:Point" y="496.0"/>
+                <di:waypoint x="400.0" xsi:type="dc:Point" y="496.0"/>
+            </bpmndi:BPMNEdge>
+        </bpmndi:BPMNPlane>
+    </bpmndi:BPMNDiagram>
+</bpmn2:definitions>

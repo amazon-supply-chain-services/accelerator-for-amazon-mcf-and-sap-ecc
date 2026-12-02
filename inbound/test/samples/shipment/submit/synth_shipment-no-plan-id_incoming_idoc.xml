@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- synth: derived from actual_shipment-01_incoming_idoc.xml; shipment with no inbound plan id (E1EDL44 PID blank) -->
+<!--PLANMETA {"idempotencyToken":"88690e3b-8bad-454f-a20f-580f40ada4af","finalAttempt":"false","retries":"0","vbeln":"0080018970"}-->
+<DELVRY07>
+  <IDOC BEGIN="1">
+    <EDI_DC40 SEGMENT="1">
+      <TABNAM>EDI_DC40</TABNAM>
+      <DOCNUM>BTP_0080018970</DOCNUM>
+      <IDOCTYP>DELVRY07</IDOCTYP>
+      <MESTYP>DESADV</MESTYP>
+      <DIRECT>1</DIRECT>
+      <CREDAT>20261117</CREDAT>
+      <CRETIM>222515</CRETIM>
+    </EDI_DC40>
+    <E1EDL20 SEGMENT="1">
+      <VBELN>0080018970</VBELN>
+      <VSTEL>1300</VSTEL>
+      <VSBED>02</VSBED>
+      <SHIPMODE>SMALL_PARCEL</SHIPMODE>
+      <KODAT>20261124</KODAT>
+      <WADAT>20261126</WADAT>
+      <LFDAT>20261127</LFDAT>
+      <TKNUM>0000001482</TKNUM>
+    </E1EDL20>
+    <E1ADRM1 SEGMENT="1">
+      <PARVW>LF</PARVW>
+      <NAME1>Frankfurt</NAME1>
+      <STRAS>Theodor-Stern-Kai 2</STRAS>
+      <ORT01>Frankfurt</ORT01>
+      <PSTLZ>60596</PSTLZ>
+      <REGIO>HE</REGIO>
+      <LAND1>DE</LAND1>
+      <TELF1></TELF1>
+    </E1ADRM1>
+    <E1ADRM1 SEGMENT="2">
+      <PARVW>WE</PARVW>
+      <PARTN>0000001187</PARTN>
+      <LIFNR>1200</LIFNR>
+      <LAND1>US</LAND1>
+      <KNREF>ATVPDKIKX0DER</KNREF>
+    </E1ADRM1>
+    <E1EDL41 SEGMENT="1">
+      <QUALF>15</QUALF>
+      <BELNR>0000001482</BELNR>
+    </E1EDL41>
+    <E1EDL41 SEGMENT="2">
+      <QUALF>02</QUALF>
+      <BELNR>4500022887</BELNR>
+    </E1EDL41>
+    <E1EDL44 SEGMENT="1">
+      <QUALF>PID</QUALF>
+      <BELNR></BELNR>
+    </E1EDL44>
+    <E1EDL44 SEGMENT="2">
+      <QUALF>ACT</QUALF>
+      <BELNR></BELNR>
+    </E1EDL44>
+    <E1EDL44 SEGMENT="3">
+      <QUALF>SID</QUALF>
+      <BELNR></BELNR>
+    </E1EDL44>
+    <E1EDL37 SEGMENT="1">
+      <TKNUM>0000001482</TKNUM>
+      <VSART>01</VSART>
+      <TDLNR>CEP-CR-02</TDLNR>
+      <EXTI1>123456887454001</EXTI1>
+      <BOLNR></BOLNR>
+      <SIGNN></SIGNN>
+      <SCACD>UPSN</SCACD>
+    </E1EDL37>
+    <E1EDL28 SEGMENT="1">
+      <POSNR>000001</POSNR>
+      <MATNR>TG60</MATNR>
+      <LFIMG>5.000</LFIMG>
+      <MEINS>ST</MEINS>
+      <WERKS>1300</WERKS>
+      <VGBEL>4500022887</VGBEL>
+      <VGPOS>000010</VGPOS>
+    </E1EDL28>
+    <E1EDL25 SEGMENT="1">
+      <VENUM>0000003952</VENUM>
+      <EXIDV>00513005670000006601</EXIDV>
+      <BRGEW>3.000</BRGEW>
+      <GEWEI>KG</GEWEI>
+      <LAENG>50.000</LAENG>
+      <BREIT>50.000</BREIT>
+      <HOEHE>50.000</HOEHE>
+      <MEABM>CM</MEABM>
+      <UEVEL></UEVEL>
+      <HUTYP>CARTON</HUTYP>
+    </E1EDL25>
+    <E1EDL26 SEGMENT="1">
+      <VENUM>0000003952</VENUM>
+      <MATNR>TG60</MATNR>
+      <VEMNG>5.000</VEMNG>
+      <VEMEH>ST</VEMEH>
+    </E1EDL26>
+  </IDOC>
+</DELVRY07>

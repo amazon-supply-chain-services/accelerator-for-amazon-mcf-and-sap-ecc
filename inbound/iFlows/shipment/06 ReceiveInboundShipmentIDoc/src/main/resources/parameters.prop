@@ -1,0 +1,3 @@
+#Thu Oct 29 00:10:00 UTC 2026
+idocSenderPathShipment=/inboundshipment/idoc
+shipmentJmsQueue=SHIPMENT_JMS01

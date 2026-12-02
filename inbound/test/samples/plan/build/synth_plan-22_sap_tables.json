@@ -1,0 +1,23 @@
+{
+ "ebeln": "4500022898",
+ "EKKO": [
+  "4500022898|UB  |20261124|1000|1300| "
+ ],
+ "EKPO": [
+  "4500022898|00010|TG60              |1200|        5.000|ST | | |7"
+ ],
+ "EKET": [
+  "4500022898|00010|0001|20261204|        5.000|        0.000"
+ ],
+ "TEXTS": {
+  "F01": "",
+  "F02": ""
+ },
+ "T001W": [
+  "1300|Frankfurt                     |0000099001"
+ ],
+ "ADRC": [
+  "0000099001|Frankfurt                               |Theodor-Stern-Kai                                           |2         |Frankfurt                               |60596     |HE |DE "
+ ],
+ "T001W_RECEIVING": "samples/plan/build/actual_plan-01_rfc_t001w_response.xml"
+}

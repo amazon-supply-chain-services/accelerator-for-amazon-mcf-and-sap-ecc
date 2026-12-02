@@ -1,0 +1,17 @@
+<rfc:BAPI_PO_CHANGE xmlns:rfc='urn:sap-com:document:sap:rfc:functions'>
+  <PURCHASEORDER>4500022893</PURCHASEORDER>
+  <POTEXTHEADER>
+    <item>
+      <TEXT_ID>F01</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL> </FORMAT_COL>
+      <TEXT_LINE>FAILURE</TEXT_LINE>
+    </item>
+    <item>
+      <TEXT_ID>F16</TEXT_ID>
+      <LANGU>E</LANGU>
+      <FORMAT_COL>*</FORMAT_COL>
+      <TEXT_LINE>||Submit failed: HTTP operation failed invoking https://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-plans/con</TEXT_LINE>
+    </item>
+  </POTEXTHEADER>
+</rfc:BAPI_PO_CHANGE>

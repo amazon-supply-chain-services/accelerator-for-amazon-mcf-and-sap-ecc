@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 09 12:00:00 UTC 2026
+description=Read Inbound Plans from the plan JMS queue and pass each one to SubmitInboundPlan. A retried error returns the message to the queue (exponential backoff); on the last attempt a failure is reported by email and the message leaves the queue. Writes nothing to SAP.

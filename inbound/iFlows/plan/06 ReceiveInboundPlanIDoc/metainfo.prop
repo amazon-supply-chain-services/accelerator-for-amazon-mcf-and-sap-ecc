@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 09 12:00:00 UTC 2026
+description=SAP-push transport shim; no SAP write. Receives the Inbound Order IDoc and sends it to the plan queue with the headers idempotencyToken and PlanEbeln.

@@ -1,0 +1,5 @@
+# Gradle
+.gradle/
+# Only the harness output: fixture folders named build/ (samples/plan/build, ...) are tracked.
+/build/
+.DS_Store

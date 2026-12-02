@@ -1,0 +1,41 @@
+{
+  "NotificationVersion" : "1.0",
+  "NotificationType" : "INBOUND_SHIPMENT_RECEIPT",
+  "PayloadVersion" : "1.0",
+  "EventTime" : "2026-11-03T08:03:37.254Z",
+  "Payload" : {
+    "inboundShipmentReceiptNotification" : {
+      "id" : "87a844cc-f2d7-4b8f-9003-d8a4cc359f20006",
+      "updatedTime" : "1793692898000000",
+      "inboundConfigurationId" : "0123456789",
+      "externalReferenceId" : "0080018967",
+      "unitSummaries" : [ {
+        "planId" : "lineItem_1826fecd-18bc-421f-b7ee-0735a5523326",
+        "planLineItem" : "",
+        "productIdentifier" : {
+          "amazonSku" : "TG60"
+        },
+        "updateAmounts" : {
+          "totalAmount" : {
+            "value" : "5.0",
+            "unit" : "EACH"
+          },
+          "acceptedAmount" : {
+            "value" : "5.0",
+            "unit" : "EACH"
+          },
+          "damagedAmount" : {
+            "value" : "0.0",
+            "unit" : "EACH"
+          }
+        }
+      } ]
+    }
+  },
+  "NotificationMetadata" : {
+    "ApplicationId" : "amzn1.sp.solution.00000000-0000-0000-0000-000000000000",
+    "SubscriptionId" : "a7c81673-1dce-42c2-848c-776778fde4ef",
+    "PublishTime" : "2026-11-03T08:03:38.670Z",
+    "NotificationId" : "00482a49-3a6f-537b-85a2-8bb1d184ad45015"
+  }
+}

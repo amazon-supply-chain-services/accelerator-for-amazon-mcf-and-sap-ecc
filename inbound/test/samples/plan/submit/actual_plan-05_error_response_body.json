@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "code": "ResourceExists",
+      "message": "The resource is currently being processed and cannot be updated. Wait a moment and retry the request."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Raw captures from the tenant. They hold live access tokens and are never committed.
+# tools/extract_attachment_log.py reads them and writes the redacted actual_ fixtures.
+_source/
+
+# Gradle
+.gradle/
+# Only the harness output: fixture folders named build/ (samples/plan/build, ...) are tracked.
+/build/
+.DS_Store

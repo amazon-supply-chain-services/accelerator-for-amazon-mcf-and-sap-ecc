@@ -1,0 +1,25 @@
+#Mon Nov 23 18:00:00 UTC 2026
+API\ Auth\ Header\ Key=x-amz-access-token
+Grant\ Type=refresh_token
+SP_API_Token_Address=https\://api.amazon.com/auth/o2/token
+Selling\ Partner\ API\ Security\ Material=Amazon_SP_REST_Credentials_UIB
+Selling\ Partner\ API\ Security\ Parameter=Amazon_SP_REST_Refresh_Token_UIB
+alertCredentialName=EmailAlert
+alertDedupStore=SHIPMENT_ALERT_DEDUP
+alertInfoEnabled=false
+alertMailFrom=alerts@example.com
+alertMailToFunctional=alerts@example.com
+alertMailToTechnical=alerts@example.com
+alertSubjectPrefix=[UIB Shipment]
+alertsEnabled=true
+classByErrorCode=ResourceLocked\:R,ResourceExists\:F
+classByHttpStatus=400\:F,401\:T,403\:T,404\:F,409\:F,413\:F,422\:F,429\:R,500\:R,503\:R
+dataStoreName=INBOUND_SHIPMENTS
+eccRfcDestination=ECC_RFC_ED3
+inboundConfigurationId=0123456789
+maxShipmentAgeHours=6
+pd_GetInboundShipment=/inboundshipment/get
+smtpAddress=smtp.gmail.com\:587
+spapiInboundShipmentsUrl=https\://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-shipments
+textIdAction=0001
+textIdStatus=0011

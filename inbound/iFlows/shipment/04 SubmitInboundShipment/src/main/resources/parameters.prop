@@ -1,0 +1,36 @@
+#Wed Oct 28 23:50:00 UTC 2026
+API\ Auth\ Header\ Key=x-amz-access-token
+Grant\ Type=refresh_token
+SP_API_Token_Address=https\://api.amazon.com/auth/o2/token
+Selling\ Partner\ API\ Security\ Material=Amazon_SP_REST_Credentials_UIB
+Selling\ Partner\ API\ Security\ Parameter=Amazon_SP_REST_Refresh_Token_UIB
+alertCredentialName=EmailAlert
+alertMailFrom=alerts@example.com
+alertMailToFunctional=alerts@example.com
+alertMailToTechnical=alerts@example.com
+alertSubjectPrefix=[UIB Shipment]
+alertsEnabled=true
+classByErrorCode=ResourceLocked\:R,ResourceExists\:F
+classByHttpStatus=400\:F,401\:T,403\:T,404\:F,409\:F,413\:F,422\:F,429\:R,500\:R,503\:R
+dataStoreExpiryDays=7
+dataStoreName=INBOUND_SHIPMENTS
+defaultDimUnit=CM
+defaultPhoneNumber=5101234567
+dimUnitMap=M=CENTIMETER\:100,CM=CENTIMETER\:1,MM=CENTIMETER\:0.1,FT=INCH\:12,IN=INCH\:1
+eccRfcDestination=ECC_RFC_ED3
+facilityMap=0000001187=BNA6,0000001188=BNA7
+httpRetryIntervalSeconds=15
+httpRetryIterations=3
+httpRetryOnConnectionFailure=true
+httpRetryResponseCodes=429,503
+inboundConfigurationId=0123456789
+pd_SubmitInboundShipment=/inboundshipment/submit
+shipmentDlqClasses=F,T,R
+shipmentJmsDlq=SHIPMENT_DLQ01
+smtpAddress=smtp.gmail.com\:587
+spapiInboundShipmentsUrl=https\://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-shipments
+textIdAction=0001
+textIdShipmentId=0003
+textIdStatus=0011
+uomMap=ST=EACH,EA=EACH,PC=EACH,CA=EACH,PR=EACH
+weightUnitMap=KG=KILOGRAM\:1,G=KILOGRAM\:0.001,LB=POUND\:1,OZ=POUND\:0.0625

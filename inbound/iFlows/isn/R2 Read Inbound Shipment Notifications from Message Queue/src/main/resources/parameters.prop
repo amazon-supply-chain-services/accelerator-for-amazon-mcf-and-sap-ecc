@@ -1,0 +1,19 @@
+#Thu Oct 29 21:00:00 UTC 2026
+ISN\ JMS\ Queue\ Name=ISN_JMS01
+ISN\ JMS\ Access\ Type=Non-Exclusive
+ISN\ JMS\ Concurrent\ Processes=1
+ISN\ JMS\ Retry\ Interval=2
+ISN\ JMS\ Exponential\ Backoff=1
+ISN\ JMS\ Max\ Retry\ Interval=60
+ISN\ JMS\ Sender\ DLQ=1
+ISN\ JMS\ Retry\ Count=3
+ISN\ DLQ\ Name=ISN_JMS_DLQ
+ISN\ DLQ\ Access\ Type=Non-Exclusive
+ISN\ DLQ\ Retention\ Alert\ Days=2
+ISN\ DLQ\ Expiration\ Days=30
+ISN\ DLQ\ Compress=1
+ISN\ DLQ\ Encrypt=1
+ISN\ DLQ\ Transfer\ Exchange\ Properties=0
+ISN\ ProcessDirect\ Address=/MCF/Inbound/ShipmentNotification
+ISN\ Log\ Title=ISNIncoming
+ISN\ Enable\ Logging=true

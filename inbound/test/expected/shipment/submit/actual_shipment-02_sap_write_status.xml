@@ -1,0 +1,18 @@
+<rfc:RFC_SAVE_TEXT xmlns:rfc='urn:sap-com:document:sap:rfc:functions'>
+  <HEADER>
+    <TDOBJECT>VBBK</TDOBJECT>
+    <TDNAME>0080018973</TDNAME>
+    <TDID>0011</TDID>
+    <TDSPRAS>E</TDSPRAS>
+  </HEADER>
+  <TEXT_LINES>
+    <item>
+      <TDOBJECT>VBBK</TDOBJECT>
+      <TDNAME>0080018973</TDNAME>
+      <TDID>0011</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORMAT>*</TDFORMAT>
+      <TDLINE>||Submit failed: HTTP operation failed invoking https://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-shipments</TDLINE>
+    </item>
+  </TEXT_LINES>
+</rfc:RFC_SAVE_TEXT>

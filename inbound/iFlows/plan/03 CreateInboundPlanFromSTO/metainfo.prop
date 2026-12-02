@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 09 12:00:00 UTC 2026
+description=Orchestrator and IN_PROGRESS lock owner for one STO. Calls BuildInboundPlanIDoc, sets the lock (BAPI_PO_CHANGE), then sends the IDoc to the plan queue with the headers idempotencyToken and PlanEbeln; ReadInboundPlansFromQueue calls SubmitInboundPlan. Exception Subprocess logs via logException.

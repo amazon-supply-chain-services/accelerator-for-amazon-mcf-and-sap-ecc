@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>idocBasicType</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>IDoc basic type</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>defaultRegion</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>region fallback</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>eccRfcDestination</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>SAP RFC destination</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdAction</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>action text id</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdPlanId</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>plan-id text id</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>pd_BuildInboundPlanIDoc</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description/>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="Receiver1" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="Sender1" attribute_id="ctype::Adapter/cname::ProcessDirect/vendor::SAP/version::1.1.2/attrId::address" attribute_uilabel="Address" param_key="pd_BuildInboundPlanIDoc"/><reference attribute_category="SAP5" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP4" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP3" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP2" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP6" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/></param_references></parameters>

@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Reusable Groovy Scripts for Amazon accelerators_Inventory
+Bundle-SymbolicName: Reusable_Groovy_Scripts_for_Amazon_accelerators_Inv
+ entory
+Bundle-Version: 1.0.43
+SAP-BundleType: ScriptCollection
+SAP-NodeType: IFLMAP
+Import-Package: org.osgi.framework
+Provide-Capability: scriptcollection.Reusable_Groovy_Scripts_for_Amazon_
+ accelerators_Inventory;version:Version="1.0.43"
+Origin-Bundle-Name: Reusable Groovy Scripts for Amazon accelerators_Inve
+ ntory
+Origin-Bundle-SymbolicName: Reusable_Groovy_Scripts_for_Amazon_accelerat
+ ors_Inventory
+

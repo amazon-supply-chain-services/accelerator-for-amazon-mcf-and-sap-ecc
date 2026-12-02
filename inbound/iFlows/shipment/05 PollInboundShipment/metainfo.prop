@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 23 18:00:00 UTC 2026
+description=Timer. Reads the in-flight Data Store entries and calls GetInboundShipment once for every entry through ProcessDirect, so Monitor has one run per delivery.

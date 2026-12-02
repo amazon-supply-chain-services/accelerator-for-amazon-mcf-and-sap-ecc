@@ -1,0 +1,90 @@
+{
+  "version": "2026-06-01",
+  "eventId": "a0c5ce82d66e0d32079fbc321db8fde05ad4",
+  "eventName": "Test Merchant0_Sandbox ICE2",
+  "eventPublishTime": "2026-11-13T03:24:32.412912563Z",
+  "data": {
+    "InventoryLevelChangeTransaction": {
+      "ChangeId": "a0c5ce82d66e0d32079fbc321db8fde05ad556",
+      "OccurredAt": "2026-11-13T03:24:05Z",
+      "Items": [
+        {
+          "EventId": "a0c5ce82d66e0d32079fbc321db8fde05ad4",
+          "TransactionType": "FOUND",
+          "Reason": "FC_PROCESS",
+          "Amount": {
+            "UnitOfMeasure": "EACH",
+            "Value": 1
+          },
+          "Disposition": "DEFECTIVE",
+          "Location": {
+            "Address": null,
+            "AmazonFacility": {
+              "FacilityId": "A2BM",
+              "FacilityType": "FC",
+              "CountryCode": "US"
+            }
+          },
+          "Product": {
+            "Skus": [
+              "TG60"
+            ],
+            "Fnsku": "X005E67G2V",
+            "Asins": [
+              "B0HPHW8LTG"
+            ]
+          },
+          "Owner": {
+            "Type": "MERCHANT",
+            "Value": "A1U5RF6I8HRI73"
+          },
+          "References": []
+        },
+        {
+          "EventId": "a0c5ce82d66e0d32079fbc321db8fde05ad5",
+          "TransactionType": "LOST",
+          "Reason": "FC_PROCESS",
+          "Amount": {
+            "UnitOfMeasure": "EACH",
+            "Value": -3
+          },
+          "Disposition": "SELLABLE",
+          "Location": {
+            "Address": null,
+            "AmazonFacility": {
+              "FacilityId": "A2BM",
+              "FacilityType": "FC",
+              "CountryCode": "US"
+            }
+          },
+          "Product": {
+            "Skus": [
+              "TG70"
+            ],
+            "Fnsku": "X005E67G2V",
+            "Asins": [
+              "B0HPHW8LTG"
+            ]
+          },
+          "Owner": {
+            "Type": "MERCHANT",
+            "Value": "A1U5RF6I8HRI73"
+          },
+          "References": []
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "data": {
+      "version": "2026-06-01",
+      "uris": [
+        "InventoryLevelChangeTransaction/a0c5ce82d66e0d32079fbc321db8fde05ad4"
+      ]
+    },
+    "subscription": {
+      "subscriptionId": "f44cb18e-31b0-45e6-b71e-0917c0bdca1e",
+      "applicationId": "amzn1.sp.solution.00000000-0000-0000-0000-000000000000"
+    }
+  }
+}

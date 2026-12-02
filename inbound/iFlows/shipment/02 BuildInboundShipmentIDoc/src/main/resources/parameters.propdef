@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>receivingPlant</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>receiving plant in scope</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdAction</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>delivery text: action</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdShipmentId</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>delivery text: shipment id</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdPlanAction</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>STO plan action text</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>textIdPlanId</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>STO plan id text</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>shipModeMap</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>VSBED to Amazon shipMode</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>scacMap</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>carrier name to SCAC</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>defaultDimUnit</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>dim unit when MEABM blank</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>facilityCountry</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>Amazon facility country</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>marketplaceId</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>marketplace id</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>defaultRegion</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>origin region when ADRC blank</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>eccRfcDestination</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>SAP RFC destination</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>pd_BuildInboundShipmentIDoc</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>PD addr Flow 2</description>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="SAP_Texts" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_GetList" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_Ekpo" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_PlanTexts" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_Vekp" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_Vttk" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_Lfa1" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_Vepo" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_T001w" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="SAP_Adrc" attribute_id="ctype::AdapterVariant/cname::sap:RFC/tp::RFC/mp::Synchronous RFC/direction::Receiver/version::1.3.0/attrId::destination" attribute_uilabel="Destination" param_key="eccRfcDestination"/><reference attribute_category="Sender1" attribute_id="ctype::Adapter/cname::ProcessDirect/vendor::SAP/version::1.1.2/attrId::address" attribute_uilabel="Address" param_key="pd_BuildInboundShipmentIDoc"/></param_references></parameters>

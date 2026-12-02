@@ -41,7 +41,10 @@ $RECYCLE.BIN/
 *.lnk
 
 ### Gradle / Java (test harness build artifacts) ###
-test/.gradle/
-test/build/
+# Only the harness build output; fixture folders named build/ (samples/plan/build, expected/shipment/build, ...) are tracked.
 .gradle/
-build/
+**/test/build/
+
+### Python (test tooling) ###
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Body>
+        <DELVRY07Response>
+            <IdocAssign>
+                <TransferId>0000000080018948</TransferId>
+                <DbId>0000000080018948</DbId>
+            </IdocAssign>
+        </DELVRY07Response>
+    </soap:Body>
+</soap:Envelope>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rfc:BAPI_OUTB_DELIVERY_CREATE_STO
+  xmlns:rfc="urn:sap-com:document:sap:rfc:functions">
+
+  <!-- ═══════════════════════════════════════
+       HEADER PARAMETERS
+       ═══════════════════════════════════════ -->
+  <SHIP_POINT>1300</SHIP_POINT>
+  <DUE_DATE>20261123</DUE_DATE>
+
+  <!-- ═══════════════════════════════════════
+       TABLE: STOCK_TRANS_ITEMS
+       Structure: BAPIDLVREFTOSTO
+       REF_DOC  = STO Number
+       REF_ITEM = STO Item (optional)
+       ═══════════════════════════════════════ -->
+  <STOCK_TRANS_ITEMS>
+    <item>
+      <REF_DOC>4500022892</REF_DOC>
+      <REF_ITEM>00010</REF_ITEM>
+    </item>
+  </STOCK_TRANS_ITEMS>
+
+</rfc:BAPI_OUTB_DELIVERY_CREATE_STO>

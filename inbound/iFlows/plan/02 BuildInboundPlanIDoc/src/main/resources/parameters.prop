@@ -1,0 +1,7 @@
+#Wed Oct 28 06:18:23 UTC 2026
+defaultRegion=HE
+eccRfcDestination=ECC_RFC_ED3
+idocBasicType=ORDERS05
+pd_BuildInboundPlanIDoc=/inbound/build
+textIdAction=F01
+textIdPlanId=F02

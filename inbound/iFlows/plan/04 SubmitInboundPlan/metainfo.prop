@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 09 12:00:00 UTC 2026
+description=Amazon-write boundary. Sends x-amzn-idempotency-token on create and update. Each failure is classified F, T or R (classifyAlert); R before the last attempt returns to the plan queue, F, T and the last R write FAILURE once, send an email (Notify Alert) and are parked in the DLQ per planDlqClasses (Park In DLQ).

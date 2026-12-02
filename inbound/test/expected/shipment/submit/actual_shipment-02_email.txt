@@ -1,0 +1,12 @@
+[UIB Shipment] ACTION: delivery 0080018973 - HTTP operation failed invoking https://sandbox.sellingpartnerapi-na.amazon.co...
+
+
+Action needed in SAP.
+
+Delivery: 0080018973
+Amazon shipment id: none
+Problem: Submit failed: HTTP operation failed invoking https://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-shipments with statusCode: 400
+  Amazon: BadRequestError: Unsupported dimension unit: METER. Only INCH and CENTIMETER are supported.
+What to do: correct the delivery in SAP, then set 0001 to REPROCESS
+            (clear 0001 when no shipment was created).
+Monitor message id: AGsEeaUTJPl-HZp6RtF9sfAwWO8d

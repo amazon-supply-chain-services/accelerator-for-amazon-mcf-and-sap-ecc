@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Fri Oct 30 21:00:00 UTC 2026
+description=ICE business flow\: dedup on ChangeId and EventId, map each item through the ICE Movement Value Mapping, post the goods movement (BAPI_GOODSMVT_CREATE), park SAP rejections in the ICE dead-letter queue

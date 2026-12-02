@@ -1,0 +1,10 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Body>
+        <ORDERS05Response>
+            <IdocAssign>
+                <TransferId>0000004500022851</TransferId>
+                <DbId>0000004500022851</DbId>
+            </IdocAssign>
+        </ORDERS05Response>
+    </soap:Body>
+</soap:Envelope>

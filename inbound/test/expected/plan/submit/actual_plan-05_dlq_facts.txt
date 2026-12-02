@@ -1,0 +1,8 @@
+PlanErrorType: FUNCTIONAL
+PlanErrorText: Submit failed: HTTP operation failed invoking https://sandbox.sellingpartnerapi-na.amazon.com/inbound/2026-07-30/inbound-plans/confirm with statusCode: 409
+PlanErrorCode: ResourceExists
+PlanHttpStatus: 409
+PlanEbeln: 4500022893
+PlanRetries: 0
+PlanFailedAt: 2026-11-23T18:46:18Z
+PlanMonitorId: AGsEifIywH2C_DY7zywnwkpNLgrV

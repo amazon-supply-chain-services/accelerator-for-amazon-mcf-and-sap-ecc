@@ -1,0 +1,52 @@
+plugins {
+    id 'groovy'
+}
+
+/*
+ * Offline test harness for the Inbound Plan and Inbound Shipment flows (Amazon Unified Inbounding, SAP ECC).
+ *
+ * Runs entirely offline: no SAP BTP / CPI runtime, no SAP ECC, no Amazon SP-API, no network.
+ * The tests load the REAL Groovy scripts from the iFlow folders and run them against a local stub of the CPI
+ * Message class, with recorded (actual_) or hand-written (synth_) fixtures in place of SAP and Amazon.
+ *
+ * Requires a JDK 17 to 21 and, the first time only, access to Maven Central for Groovy and JUnit.
+ * Run with:  ./gradlew test
+ */
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.apache.groovy:groovy:4.0.22'
+    testImplementation 'org.apache.groovy:groovy-json:4.0.22'
+    testImplementation 'org.apache.groovy:groovy-xml:4.0.22'
+    testImplementation 'org.apache.groovy:groovy-dateutil:4.0.22'   // Date.format(String) in Plan Flow 2 07_BuildIdocXml; the tenant runs that script, so it has this
+
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+/*
+ * Where the iFlow folders are. These are the only repository-specific paths in the harness:
+ * today the flows sit in the accelerator workspace; in the published repository they are under iFlows/.
+ */
+def flowRoots = [
+    plan    : file('../iFlows/plan'),
+    shipment: file('../iFlows/shipment'),
+    isn     : file('../iFlows/isn'),
+]
+
+test {
+    useJUnitPlatform()
+    systemProperty 'samples.dir', file('samples').absolutePath
+    systemProperty 'expected.dir', file('expected').absolutePath
+    flowRoots.each { feature, dir -> systemProperty "flows.${feature}", dir.absolutePath }
+    reports.junitXml.outputPerTestCase = true   // each test's output (its "fixture:" lines) in its own testcase, for tools/write_test_results.py
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+        exceptionFormat 'full'
+        showStandardStreams = true
+    }
+}

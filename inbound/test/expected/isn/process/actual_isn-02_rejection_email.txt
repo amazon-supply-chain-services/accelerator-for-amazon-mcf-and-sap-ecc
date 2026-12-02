@@ -1,0 +1,19 @@
+[UIB ISN] Notification rejected: delivery 0080018971
+Inbox
+
+alerts@example.com
+3:01 PM (19 minutes ago)
+to me
+
+An Inbound Shipment Notification was rejected and parked in the dead-letter queue ISN_JMS_DLQ.
+
+Reason:
+  Goods receipt not posted for delivery 0080018971: E M7/022 PU Withdrawn qty exceeded by 5 PC : TG60 1200 0002
+
+Delivery:        0080018971
+Amazon shipment: 87a844cc-f2d7-4b8f-9003-d8a4cc359f20006
+NotificationId:  00482a49-3a6f-537b-85a2-8bb1d184ad45015
+updatedTime:     1793692898000000
+Dedup key:       T32H6Z4SJTTGIARNNEBK
+
+The original notification is the body of the dead-letter queue message. No goods receipt was posted for it.

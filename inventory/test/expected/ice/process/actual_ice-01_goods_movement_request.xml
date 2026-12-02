@@ -1,0 +1,21 @@
+<rfc:BAPI_GOODSMVT_CREATE xmlns:rfc="urn:sap-com:document:sap:rfc:functions">
+  <GOODSMVT_HEADER>
+    <DOC_DATE>20261113</DOC_DATE>
+    <PSTNG_DATE>20261125</PSTNG_DATE>
+    <REF_DOC_NO>NPB3LMX7MK3H7NYUAXBM</REF_DOC_NO>
+    <HEADER_TXT>Amazon ICE Inventory Adjustment</HEADER_TXT>
+  </GOODSMVT_HEADER>
+  <GOODSMVT_CODE>
+    <GM_CODE>04</GM_CODE>
+  </GOODSMVT_CODE>
+  <GOODSMVT_ITEM>
+      <item>
+        <MATERIAL>TG60</MATERIAL>
+        <PLANT>1200</PLANT>
+        <STGE_LOC>0002</STGE_LOC>
+        <MOVE_TYPE>322</MOVE_TYPE>
+        <ENTRY_QNT>1</ENTRY_QNT>
+        <ENTRY_UOM>ST</ENTRY_UOM>
+      </item>
+  </GOODSMVT_ITEM>
+</rfc:BAPI_GOODSMVT_CREATE>

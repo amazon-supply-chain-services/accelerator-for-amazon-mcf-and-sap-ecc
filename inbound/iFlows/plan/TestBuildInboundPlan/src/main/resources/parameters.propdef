@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><parameters><parameter>
+    <key/>
+    <name>pd_BuildInboundPlanIDoc</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>PD addr Flow 2</description>
+    <additionalMetadata/>
+  </parameter><parameter>
+    <key/>
+    <name>testHttpPath</name>
+    <type>xsd:string</type>
+    <isRequired>false</isRequired>
+    <constraint/>
+    <description>HTTPS path</description>
+    <additionalMetadata/>
+  </parameter><param_references><reference attribute_category="Sender1" attribute_id="/attrId::urlPath" attribute_uilabel="" param_key="testHttpPath"/><reference attribute_category="Receiver1" attribute_id="ctype::Adapter/cname::ProcessDirect/vendor::SAP/version::1.1.2/attrId::address" attribute_uilabel="Address" param_key="pd_BuildInboundPlanIDoc"/></param_references></parameters>

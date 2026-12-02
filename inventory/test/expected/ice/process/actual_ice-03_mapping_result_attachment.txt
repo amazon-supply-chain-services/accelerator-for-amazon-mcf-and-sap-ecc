@@ -1,0 +1,8 @@
+ChangeId: a0c5ce82d66e0d32079fbc321db8fde05ad557
+Value Mapping: AmazonICE/ICE_MOVE_TYPE -> SAP/MOVE_TYPE, AmazonICE/ICE_MOVE_REAS -> SAP/MOVE_REAS
+Items: 1, mapped: 0, skipped: 1
+Outcome: no mapped items, flow ends without a BAPI call
+
+Item 1: EventId=a0c5ce82d66e0d32079fbc321db8fde05ad4
+  key: FOUND123|FC_PROCESS|FC|DEFECTIVE|+
+  result: NOT FOUND, no AmazonICE/ICE_MOVE_TYPE value for this key, item skipped

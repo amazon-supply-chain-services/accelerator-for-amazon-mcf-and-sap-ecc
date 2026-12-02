@@ -33,7 +33,7 @@ requirements for public distribution.
 
 ## Test Harness (Amazon — original work)
 
-The offline test harness under `test/` is original Amazon work. To execute the
+The offline test harnesses under `outbound/test/`, `inbound/test/` and `inventory/test/` are original Amazon work. To execute the
 production transformation scripts locally — without the SAP BTP Cloud Integration
 (CPI) runtime, and without any SAP or Amazon connectivity — it includes:
 
@@ -41,7 +41,9 @@ production transformation scripts locally — without the SAP BTP Cloud Integrat
   `com.sap.gateway.ip.core.customdev.util.Message` and the `messageLogFactory`
   binding. Only the class/API name and the method signatures the scripts call
   (`getBody`, `setBody`, `getProperty`, `setProperty`, `getProperties`,
-  `setHeader`, `getMessageLog`) are reproduced, because the production scripts
+  `setHeader`, `getMessageLog`) are reproduced, and in the inbound and inventory
+  harnesses the same is done for `ITApiFactory`, the secure store interfaces and
+  the value mapping interface the scripts call, because the production scripts
   `import` that package name and must compile against it. The implementation is
   entirely original — no SAP-authored code is copied or included.
 - A `groovy.util.XmlSlurper` compatibility shim that delegates to the standard

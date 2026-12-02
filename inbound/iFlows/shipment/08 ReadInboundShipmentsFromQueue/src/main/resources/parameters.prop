@@ -1,0 +1,13 @@
+#Mon Nov 09 12:00:00 UTC 2026
+alertCredentialName=EmailAlert
+alertMailFrom=alerts@example.com
+alertMailToTechnical=alerts@example.com
+alertSubjectPrefix=[UIB Shipment]
+alertsEnabled=true
+pd_SubmitInboundShipment=/inboundshipment/submit
+shipmentJmsExponentialBackoff=1
+shipmentJmsMaxRetryInterval=60
+shipmentJmsQueue=SHIPMENT_JMS01
+shipmentJmsRetryCount=3
+shipmentJmsRetryInterval=2
+smtpAddress=smtp.gmail.com\:587

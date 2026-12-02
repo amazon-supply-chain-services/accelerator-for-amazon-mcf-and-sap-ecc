@@ -1,0 +1,16 @@
+  Connection               : keep-alive
+  Content-Length           : 186
+  Content-Type             : application/json
+  Date                     : Mon, 23 Nov 2026 18:46:12 GMT
+  Edge-Cache-Control       : no-store,no-cache,stale-if-error=0,stale-while-revalidate=0
+  Server                   : Server
+  Strict-Transport-Security: max-age=47474747; includeSubDomains; preload
+  Vary                     : User-Agent,Accept-Encoding
+  Via                      : 1.1 58de144297b2ef277d1d9fd26ad452dc.cloudfront.net (CloudFront)
+  X-Amz-Cf-Id              : c8FrawGR32ajRqoaKpi4bkdPS_SJEkNjdD1fIve2UZiTCGGnfXjYPQ==
+  X-Amz-Cf-Pop             : IAD61-P2
+  X-Amzn-Trace-Id          : Root=1-6b0489f4-94be1cac8d3d4c09
+  X-Cache                  : Error from cloudfront
+  x-amz-apigw-id           : OPF94be1cac8d3d
+  x-amz-rid                : 4QWHSYVP7V0NFF0W8KSD
+  x-amzn-RequestId         : 94be1cac-8d3d-4c09-b6b9-f4154fb3a147

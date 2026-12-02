@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Mon Nov 23 18:00:00 UTC 2026
+description=Per entry flow, called by PollInboundShipment once for every Data Store entry through ProcessDirect, so Monitor has one run per delivery. Timer-driven poll of INBOUND_SHIPMENTS\: per entry GET getInboundShipment, evaluate, on a terminal outcome write 0011 then 0001 (RFC_SAVE_TEXT) and delete the entry. Exception Subprocess per entry logs via logException.
